@@ -10,7 +10,7 @@ Het doel van Travel Link is om spontane en betekenisvolle ontmoetingen mogelijk 
 Onze primaire doelgroep bestaat uit vakantiegangers die op zoek zijn naar sociaal contact, gedeelde activiteiten of simpelweg gezelschap tijdens hun reis. De app biedt zowel individuele reizigers als groepen een manier om connecties te maken op een veilige en toegankelijke manier.
 
 ## Deskresearch
-## Ivy 
+### Ivy 
 
 Voor de app TravelLink heb ik online onderzoek gedaan om beter te begrijpen waarom spontane ontmoetingen tijdens reizen belangrijk zijn. Dit onderzoek heb ik gebruikt om de functies en het ontwerp van mijn app beter te maken.
 
