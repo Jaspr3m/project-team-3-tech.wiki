@@ -1,8 +1,3 @@
-# Concept
-Onze website helpt gebruikers meetings in te plannen en te matchen met mensen met de zelfde intrewsses. Op basis van ingevulde data kan een gebruiker een meetingf creeeren op locatie. de gebruiker kan meetings personaliseren door gebruik te maken met filters bij: cafe meeting of studie meeting. Mensen met zelfgde intresses of die inde buurt zij  kunnen meeting joinen. Zo worden mensen in aanmerking met elkaar gebracht en kunnen ze elkaar ontmoeten.
-
-
-
 
 # Week 3
 
