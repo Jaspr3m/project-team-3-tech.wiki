@@ -56,6 +56,15 @@ Als een ___ wil ik ___ zodat ___
 
 - Als een gebruiker wil ik een chatfunctie, zodat ik iemand eerst digitaal kan leren kennen voordat ik hem/haar in het echt ontmoet.
 
+### Ivy
+“Als solo traveler wil ik makkelijk zien wie er in dezelfde stad is, zodat ik samen activiteiten kan plannen.”
+
+“Als gebruiker wil ik filters kunnen instellen, zodat ik matches vind die passen bij mijn interesses.”
+
+“Als reiziger wil ik mensen kunnen beoordelen, zodat anderen weten wie betrouwbaar is.”
+
+“Als gebruiker wil ik iemand kunnen blokkeren, zodat ik me veilig voel.”
+
 # Features van de app:'
 ## 1. Account en authenticatie
 
