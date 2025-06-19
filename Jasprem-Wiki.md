@@ -4,9 +4,9 @@ Insert gwn wat je hebt gedaan
 
 # Job Story
 ???
-# LO-FI Schermen (Figma) todo
+# LO-FI Desktop Schermen (Figma) todo
 gewoon alle me-fi's versimpelen (stroke only)
-# ME-FI Schermen (Figma)
+# ME-FI Desktop Schermen (Figma)
 screenshots + uitleg
 # Create Meet
 screenshots + uitleg
