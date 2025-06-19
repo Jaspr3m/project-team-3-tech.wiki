@@ -134,6 +134,7 @@ We hebben wireframes gemaakt voor de belangrijkste schermen van de app, zoals he
 
 
 <img width="542" alt="Screenshot 2025-06-19 at 11 19 06 AM" src="https://github.com/user-attachments/assets/a046effd-71df-4ec1-8b75-20aadb1eff5c" />
+
 *Lofi wireframes, te vinden op onze miro*
 
 <img width="844" alt="Screenshot 2025-06-12 at 2 41 46 PM" src="https://github.com/user-attachments/assets/0792d3b8-72d0-4432-b6b5-26a8014bbbd3" />
