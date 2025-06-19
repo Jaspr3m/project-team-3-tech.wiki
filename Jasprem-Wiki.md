@@ -11,12 +11,12 @@ screenshots + uitleg
 # Account Setup
 Ik heb de Account Setup flow aangemaakt die de gebruiker tegemoet komt na het aanmaken van hun account. Hierin (volgens de informatie die in de screenshot bevindt) kan de gebruiker gelijk zijn/haar informatie invullen, wat ook integraal is bij het kunnen matchen met een ander gebruiken binnen een meet. Nogmaals vindt deze pagina zich plaats na de registratie pagina (die Ryan heeft gemaakt).
 
-.
+
 ![image](https://github.com/user-attachments/assets/8e1e9a36-a66c-4077-a104-8f6cc59b2465)
 # Create Meet
 Ik ben verder nog verantwoordelijk geweest voor het maken van de 'Create Meet' functie, waarin je als gebruiker een zogenaamde 'Meet' kan aanmaken. Volgens deze screenshot die ik heb gemaakt van de Create Meet pagina vul je dan de relevante informatie in, en wordt dus de meet opgeslagen in de database.
 
-.
+
 ![image](https://github.com/user-attachments/assets/e1aaaf58-7923-4116-84d8-67625d7a7bfe)
 # Manage Meet 
 screenshots + uitleg
