@@ -131,6 +131,8 @@ In week 4 zijn we begonnen met het conceptualiseren van onze ideeën voor de web
 
 ## Wireframes
 We hebben wireframes gemaakt voor de belangrijkste schermen van de app, zoals het inloggen/aanmelden, de homepagina en de profielpaginas.
+
+
 <img width="542" alt="Screenshot 2025-06-19 at 11 19 06 AM" src="https://github.com/user-attachments/assets/a046effd-71df-4ec1-8b75-20aadb1eff5c" />
 *Lofi wireframes, te vinden op onze miro*
 
@@ -138,7 +140,7 @@ We hebben wireframes gemaakt voor de belangrijkste schermen van de app, zoals he
 <img width="775" alt="Screenshot 2025-06-12 at 2 41 20 PM" src="https://github.com/user-attachments/assets/834c2282-5720-4b47-9a23-1a5c6f325749" />
 
 
-(me-fi wireframes voor mobiel en desktop. voor meer zie [[onze figma](https://www.figma.com/design/3sLQMokLrrixeutYs5LXTK/Project-Tech-design-file?node-id=0-1&t=eMOcWpfDlSi0JeI7-1)]
+(me-fi wireframes voor mobiel en desktop. voor meer zie [[onze figma](https://www.figma.com/design/3sLQMokLrrixeutYs5LXTK/Project-Tech-design-file?node-id=0-1&t=eMOcWpfDlSi0JeI7-1)])
 
 ## MoSCoW
 Om keuzes te maken over welke functies het meest waardevol waren voor onze doelgroep, gebruikten we de **MoSCoW-methode**. Hiermee konden we de features opdelen in:
