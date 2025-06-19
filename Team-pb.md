@@ -126,9 +126,31 @@ Ondersteuning voor media: afbeeldingen, video’s, voice notes
 
 
 
+# Conceptualiseren
+In week 4 zijn we begonnen met het conceptualiseren van onze ideeën voor de website. Ons doel was om het concept wat concreter te maken door middel van wireframes, requirement lists en brainstorm sessies, zodat we daarna konden beginnen met het bouwen van de website.
 
-week 4
-conceptualiseren
+We hebben wireframes gemaakt voor de belangrijkste schermen van de app, zoals het inloggen/aanmelden, de homepagina en de profielpaginas.
+
+![Screenshot 2025-06-12 at 2.41.20 PM.png](attachment:78c622b3-5f8b-4f3c-a455-2c4d314b7fbf:Screenshot_2025-06-12_at_2.41.20_PM.png)
+
+![Screenshot 2025-06-12 at 2.41.46 PM.png](attachment:00ff5d2e-0dbb-4671-8e92-9a66bd151ad0:Screenshot_2025-06-12_at_2.41.46_PM.png)
+
+(me-fi wireframes voor mobiel en desktop. voor meer zie [[onze figma](https://www.figma.com/design/3sLQMokLrrixeutYs5LXTK/Project-Tech-design-file?node-id=0-1&t=eMOcWpfDlSi0JeI7-1)](https://www.figma.com/design/3sLQMokLrrixeutYs5LXTK/Project-Tech-design-file?node-id=0-1&t=eMOcWpfDlSi0JeI7-1))
+
+Om keuzes te maken over welke functies het meest waardevol waren voor onze doelgroep, gebruikten we de **MoSCoW-methode**. Hiermee konden we de features opdelen in:
+
+- **Must-have** (zoals inlog functie en filter functie),
+- **Should-have** (zoals bepaalde notificaties of de mogelijkheid om andere gebruikers te ‘reviewen’ (bij bijv. ongewenst gedrag tijdens de meet)),
+- **Could-have** (zoals een dark mode en swipe based matching) en
+    
+    ![Screenshot 2025-06-12 at 2.50.52 PM.png](attachment:829f24ff-790e-4ce5-8514-7142ee966e12:Screenshot_2025-06-12_at_2.50.52_PM.png)
+    
+
+Om te zorgen dat de stem van elk teamlid werd gehoord bij het kiezen van ontwerpopties, pasten we ook **dotvoting** toe. Iedereen kreeg een aantal stemrondjes om te verdelen over paginas en functies die wij het belangerijkst vonden. 
+
+![Screenshot 2025-06-12 at 2.50.17 PM.png](attachment:e42d9c2e-a421-4873-a298-23275886a345:Screenshot_2025-06-12_at_2.50.17_PM.png)
+
+Toen we het eens waren over een concept zijn we de onderdelen van de website gaan onderverdelen en begonnen met het coderen van onze componenten.
 
 
 
