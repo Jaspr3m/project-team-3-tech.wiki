@@ -1,9 +1,9 @@
 Insert gwn wat je hebt gedaan
 
 # Desk Research
-
+---
 # Job Story
-???
+---
 # LO-FI Desktop Schermen (Figma)
 gewoon alle me-fi's versimpelen (stroke only)
 # ME-FI Desktop Schermen (Figma)
