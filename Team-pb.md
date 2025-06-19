@@ -129,26 +129,36 @@ Ondersteuning voor media: afbeeldingen, video’s, voice notes
 # Conceptualiseren
 In week 4 zijn we begonnen met het conceptualiseren van onze ideeën voor de website. Ons doel was om het concept wat concreter te maken door middel van wireframes, requirement lists en brainstorm sessies, zodat we daarna konden beginnen met het bouwen van de website.
 
+## Wireframes
 We hebben wireframes gemaakt voor de belangrijkste schermen van de app, zoals het inloggen/aanmelden, de homepagina en de profielpaginas.
+<img width="542" alt="Screenshot 2025-06-19 at 11 19 06 AM" src="https://github.com/user-attachments/assets/a046effd-71df-4ec1-8b75-20aadb1eff5c" />
+*Lofi wireframes, te vinden op onze miro*
 
-![Screenshot 2025-06-12 at 2.41.20 PM.png](attachment:78c622b3-5f8b-4f3c-a455-2c4d314b7fbf:Screenshot_2025-06-12_at_2.41.20_PM.png)
+<img width="844" alt="Screenshot 2025-06-12 at 2 41 46 PM" src="https://github.com/user-attachments/assets/0792d3b8-72d0-4432-b6b5-26a8014bbbd3" />
+<img width="775" alt="Screenshot 2025-06-12 at 2 41 20 PM" src="https://github.com/user-attachments/assets/834c2282-5720-4b47-9a23-1a5c6f325749" />
 
-![Screenshot 2025-06-12 at 2.41.46 PM.png](attachment:00ff5d2e-0dbb-4671-8e92-9a66bd151ad0:Screenshot_2025-06-12_at_2.41.46_PM.png)
 
-(me-fi wireframes voor mobiel en desktop. voor meer zie [[onze figma](https://www.figma.com/design/3sLQMokLrrixeutYs5LXTK/Project-Tech-design-file?node-id=0-1&t=eMOcWpfDlSi0JeI7-1)](https://www.figma.com/design/3sLQMokLrrixeutYs5LXTK/Project-Tech-design-file?node-id=0-1&t=eMOcWpfDlSi0JeI7-1))
+(me-fi wireframes voor mobiel en desktop. voor meer zie [[onze figma](https://www.figma.com/design/3sLQMokLrrixeutYs5LXTK/Project-Tech-design-file?node-id=0-1&t=eMOcWpfDlSi0JeI7-1)]
 
+## MoSCoW
 Om keuzes te maken over welke functies het meest waardevol waren voor onze doelgroep, gebruikten we de **MoSCoW-methode**. Hiermee konden we de features opdelen in:
 
 - **Must-have** (zoals inlog functie en filter functie),
 - **Should-have** (zoals bepaalde notificaties of de mogelijkheid om andere gebruikers te ‘reviewen’ (bij bijv. ongewenst gedrag tijdens de meet)),
 - **Could-have** (zoals een dark mode en swipe based matching) en
-    
-    ![Screenshot 2025-06-12 at 2.50.52 PM.png](attachment:829f24ff-790e-4ce5-8514-7142ee966e12:Screenshot_2025-06-12_at_2.50.52_PM.png)
-    
 
+### *versie 1*    
+<img width="808" alt="Screenshot 2025-06-19 at 11 17 43 AM" src="https://github.com/user-attachments/assets/f6d8c75e-ea1d-4574-a15d-d025b35bd25b" />
+
+### *versie 2, bijde versies te vinden op miro*
+<img width="502" alt="Screenshot 2025-06-19 at 11 18 36 AM" src="https://github.com/user-attachments/assets/849a6797-371a-416b-97b5-9988bfecd2ff" />
+
+
+## Dotvoting
 Om te zorgen dat de stem van elk teamlid werd gehoord bij het kiezen van ontwerpopties, pasten we ook **dotvoting** toe. Iedereen kreeg een aantal stemrondjes om te verdelen over paginas en functies die wij het belangerijkst vonden. 
 
-![Screenshot 2025-06-12 at 2.50.17 PM.png](attachment:e42d9c2e-a421-4873-a298-23275886a345:Screenshot_2025-06-12_at_2.50.17_PM.png)
+<img width="687" alt="Screenshot 2025-06-19 at 11 19 54 AM" src="https://github.com/user-attachments/assets/ffcd6604-0b0d-4755-aff8-631922caa44e" />
+*dotvoting te vinden op onze miro*
 
 Toen we het eens waren over een concept zijn we de onderdelen van de website gaan onderverdelen en begonnen met het coderen van onze componenten.
 
