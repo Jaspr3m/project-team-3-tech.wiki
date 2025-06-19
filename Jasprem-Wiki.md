@@ -19,4 +19,8 @@ Ik ben verder nog verantwoordelijk geweest voor het maken van de 'Create Meet' f
 
 ![image](https://github.com/user-attachments/assets/e1aaaf58-7923-4116-84d8-67625d7a7bfe)
 # Manage Meet 
+Ik heb de pagina gemaakt waarin je de niet alleen de meets kan terug vinden die je hebt gejoined, maar de meets terug kan vinden die je hebt aangemaakt. 
+Allebei de pagina's kan je bezoeken door op de knoppen te klikken die recht boven de Meets staan.
+![image](https://github.com/user-attachments/assets/967c38fd-8f16-4cf3-9b34-4e2740c5fa75)
+
 screenshots + uitleg
