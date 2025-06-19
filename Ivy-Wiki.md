@@ -31,3 +31,40 @@ POST | /profile/:id | Slaat veranderingen op in het profiel
 bron: https://www.mongodb.com/resources/languages/mern-stack-tutorial#setting-up-the-react-router 
 
 
+# Insert0ne 
+
+<img width="839" alt="Screenshot 2025-06-19 at 12 21 19" src="https://github.com/user-attachments/assets/bc7b4573-7539-41b3-a979-a8ed37b9f51e" />
+
+bron: insert0ne: https://www.mongodb.com/docs/manual/reference/method/db.collection.insertOne/
+
+
+# Post en get / Routing
+<img width="839" alt="Screenshot 2025-06-19 at 12 23 07" src="https://github.com/user-attachments/assets/15d6f90b-e533-48b8-bbe0-31af9a7670cc" />
+bron: https://expressjs.com/en/guide/routing.html
+# Partials 
+<img width="839" alt="Screenshot 2025-06-19 at 12 24 26" src="https://github.com/user-attachments/assets/3530a3a6-29c7-4dde-9fa2-17f43e1dfec5" />
+
+bron: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
+# Tags
+- `<%` 'Scriptlet' tag, for control-flow, no output
+- `<%_` ‘Whitespace Slurping’ Scriptlet tag, strips all whitespace before it
+- `<%=` Outputs the value into the template (HTML escaped)
+- `<%-` Outputs the unescaped value into the template
+- `<%#` Comment tag, no execution, no output
+- `<%%` Outputs a literal '<%'
+- `%>` Plain ending tag
+- `%>` Trim-mode ('newline slurp') tag, trims following newline
+- `_%>` ‘Whitespace Slurping’ ending tag, removes all whitespace after it
+
+bron: https://ejs.co/#docs
+# Update0ne etc
+<img width="755" alt="Screenshot 2025-06-19 at 12 26 18" src="https://github.com/user-attachments/assets/9445adc6-98b5-421b-8b13-7871192581f9" />
+bron: https://www.mongodb.com/docs/manual/tutorial/insert-documents/
+# Multer / Bestand (Foto's) uploaden
+
+<img width="727" alt="Screenshot 2025-06-19 at 12 27 15" src="https://github.com/user-attachments/assets/c489a9a3-21f1-426d-a5cb-8a005c4722a2" />
+
+bron: https://www.npmjs.com/package/multer  
+
+# Navbar hightlighten (.active) 
+bron: https://www.youtube.com/watch?v=mP2LnkOqLHk 
