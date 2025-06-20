@@ -1,9 +1,10 @@
-# Onderzoek: 
+# Week2
+## Onderzoek: 
 ## Persona versie 1
 
 <img width="827" alt="Screenshot 2025-05-12 at 12 58 04" src="https://github.com/user-attachments/assets/240890d3-9d9a-4ede-b70a-50e748959ae3" />
 
-## Deskresearch
+### Deskresearch
 Voor de app TravelLink heb ik online onderzoek gedaan om beter te begrijpen waarom spontane ontmoetingen tijdens reizen belangrijk zijn. Dit onderzoek heb ik gebruikt om de functies en het ontwerp van mijn app beter te maken.
 
 Ik kwam op de website van Skyscanner een interessant onderzoek tegen. Zij zeggen dat mensen spontane reizen leuker vinden dan reizen die lang van tevoren gepland zijn:
@@ -32,9 +33,9 @@ Deze informatie gebruikte ik om te zorgen dat TravelLink overzichtelijk is en da
 
 Conclusie:
 Dankzij dit onderzoek weet ik dat spontane ontmoetingen belangrijk zijn voor reizigers en dat er nog weinig apps zijn die dit goed doen. Daarom richt TravelLink zich volledig op eenvoudige, snelle en spontane ontmoetingen tijdens het reizen.
-
-#Ideeën genereren
-## Lo-fi schermen
+#Week 3
+##Ideeën genereren
+### Lo-fi schermen
 
 Voor mijn lo-fi prototype heb ik de basics schermen van onze app geschets. Is een app waarin gebruikers elkaar kunnen ontmoeten op locatie. Ik maakte schermen voor login, het invullen van reisdata, een homepage met meetings en locaties, een kaart om mensen in de buurt te zien, en een profielpagina. De focus ligt op eenvoud. 
 
