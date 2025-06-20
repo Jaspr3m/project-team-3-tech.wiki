@@ -45,9 +45,10 @@ Voor mijn lo-fi prototype heb ik de basics schermen van onze app geschets. Is ee
 
 <img width="928" alt="Screenshot 2025-05-14 at 18 24 19" src="https://github.com/user-attachments/assets/99380fef-2ace-4091-a9a7-dc344696b7b5" />
 versie 2
-![Stijlblad v2](https://github.com/user-attachments/assets/eba7c373-f7ac-40b5-88fb-eb2e3536499e)
 
 
+
+![Stijlblad v2](https://github.com/user-attachments/assets/bebb1b87-6fa9-4cd4-a017-4e30149243e4)
 
 # Api
 
@@ -55,7 +56,6 @@ versie 2
 
 Methode | URL | Wat 
 -- | -- | --
-
 GET | /create-test-profile | Maakt een testgebruiker aan
 GET | /profile/:id | Laat profiel van 1 gebruiker zien
 POST | /profile/:id | Slaat veranderingen op in het profiel
