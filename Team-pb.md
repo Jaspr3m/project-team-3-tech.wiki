@@ -146,26 +146,12 @@ Toen we het eens waren over een concept zijn we de onderdelen van de website gaa
 
 # Week 4
 
-<html><head></head><body>
+
 Methode | Route | Beschrijving
 -- | -- | --
-GET | /register | Toon registratie­formulier
-POST | /register | Verwerk registratie, maak nieuwe gebruiker
-GET | /login | Toon inlog­formulier
-POST | /login | Verwerk inlog, zet req.session.userId
-GET | /logout | Vernietig sessie en redirect naar /login
-GET | /loginHome | Toon overzichtspagina vóór inloggen
-GET | /home | Homepage met alle meets
-GET | /profile | Redirect naar eigen profiel /profile/:id
-GET | /profile/:id | Toon profiel­pagina (view of edit modus)
-POST | /profile/:id | Verwerk profiel­update + foto­upload
-GET | /more-meets | Filter- en sorteeroverzicht van alle meets
-GET | /create-meet | Toon “Create Meet” formulier
-POST | /create-meet | Verwerk nieuw meet en sla op in DB
-GET | /api/meets | JSON-API: zoek meets op keyword/address/date
-GET | /notifications | Toon recente notificaties
 
-</body></html>
+
+</tbody>
 
 Omdat onze app een mobiele/web app voor reis­liefhebbers (20–40 jaar) die spontaan nieuwe mensen willen ontmoeten tijdens trips.
 
@@ -176,4 +162,36 @@ Plan & beheer je eigen events (“meets”) in een paar klikken.
 Profiel & voorkeuren stellen je in staat om alleen getagde events te zien die aansluiten op jouw persoonlijke “vibe” (chill, party, mindful…).
 
 Ons doel is om de drempel voor sociaal contact op reis zo laag mogelijk te maken: wél eenvoudig, wél veilig en wél leuk.
+
+### Express-Session 
+
+Bron: https://socket.io/how-to/use-with-express-session
+
+We gebruiken express-session als volgt:
+
+Inloggen = sessie zetten
+Zodra gebruiker inlogt, slaan we alleen hun databank-ID op in de sessie:
+
+js
+Kopiëren
+Bewerken
+// na succesvolle login
+req.session.userId = user._id;
+In je browser komt dan een onherleidbaar sessie-cookie, maar nie wachtwoord of andere gevoelige info.
+
+Middleware laadt je profiel
+Voor elke volgende pagina haal je met die userId één kee gebruikersrecord uit de database en zet je dat in "user". Zo staat in álle templates automatisch hun profiel­gegevens klaar.
+
+Alleen gebruiker data
+Omdat we in de sessie alleen gebruikers ID bewaren, zien en bewerken gebruikers altijd alleen hun eigen profiel, meet-events en notificaties. Anderen kunnen niet zomaar bij hun data.
+
+Veilig & makkelijk
+
+Je stuurt nooit gevoelige data naar de client, alleen een sessie-ID.
+
+Als gebruiker uitlogt, vernietigen we de sessie (cookie + server-data).
+
+Wil de gebruiker later opschalen, dan zet hij/zij die sessies gewoon in MongoDB, zonder je code aan te passen.
+
+=>> we onthouden wie de gebruiker is via een klein, veilig sessie-cookie, en laden alleen dát ene gebruikers­record telkens opnieuw. Dat maakt de code simpel én veilig.
 
