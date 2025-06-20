@@ -106,9 +106,9 @@ bron: https://www.npmjs.com/package/multer
 # Week 6 
 ## Feedback & iteraties
 
-<img width="562" alt="Screenshot 2025-06-20 at 02 42 27" src="https://github.com/user-
+<img width="562" alt="Screenshot 2025-06-20 at 02 42 27" src="https://github.com/user-attachments/assets/03fa98a1-6553-4267-b8e5-3758d24f11ad" />
 <img width="604" alt="Screenshot 2025-06-20 at 02 43 03" src="https://github.com/user-attachments/assets/f24ae79f-9637-4dfc-bda0-043d3f6a4d9f" />
-attachments/assets/03fa98a1-6553-4267-b8e5-3758d24f11ad" />
+
 <img width="562" alt="Screenshot 2025-06-20 at 02 42 44" src="https://github.com/user-attachments/assets/0797bd09-4435-41c5-94bf-90f4571cd388" />
 <img width="604" alt="Screenshot 2025-06-20 at 02 43 13" src="https://github.com/user-attachments/assets/b1a45a84-97ce-4ac5-b203-2cfdb2293d33" />
 ## Navbar hightlighten (.active) 
