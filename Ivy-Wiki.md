@@ -103,7 +103,7 @@ bron: https://www.mongodb.com/docs/manual/tutorial/insert-documents/
 
 bron: https://www.npmjs.com/package/multer  
 
-# Week 6 
+# Week 5
 ## Feedback & iteraties
 
 <img width="562" alt="Screenshot 2025-06-20 at 02 42 27" src="https://github.com/user-attachments/assets/03fa98a1-6553-4267-b8e5-3758d24f11ad" />
@@ -117,5 +117,9 @@ bron: https://www.youtube.com/watch?v=mP2LnkOqLHk
 
 <img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
 
+# Week 6
+# Week 7
+# Week 8
+# Week 9
 
 
