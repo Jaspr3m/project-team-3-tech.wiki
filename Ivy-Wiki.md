@@ -101,3 +101,25 @@ bron: https://www.npmjs.com/package/multer
 
 # Navbar hightlighten (.active) 
 bron: https://www.youtube.com/watch?v=mP2LnkOqLHk 
+
+![Screenshot 2025-05-22 at 16.57.29.png](attachment:a82ef5bd-2514-4137-aa22-32e8ef838ec8:Screenshot_2025-05-22_at_16.57.29.png)
+
+![Screenshot 2025-05-22 at 16.57.32.png](attachment:22606d73-79ac-46d9-8d20-acba8772681b:Screenshot_2025-05-22_at_16.57.32.png)
+
+Code van multer voor het uploaden vna foto: https://www.npmjs.com/package/multer 
+
+![Screenshot 2025-06-05 at 01.55.57.png](attachment:9d18c4fa-e531-4f61-9356-bd986f954655:Screenshot_2025-06-05_at_01.55.57.png)
+
+![Screenshot 2025-06-05 at 02.02.46.png](attachment:28308bf1-7337-4389-9e17-17fd2b7a7f4c:Screenshot_2025-06-05_at_02.02.46.png)
+
+![Screenshot 2025-06-11 at 21.05.48.png](attachment:e679daa1-45a3-4263-80cc-8bf81fe18b4f:Screenshot_2025-06-11_at_21.05.48.png)
+
+multer installeren: https://github.com/expressjs/multer 
+
+app.get('/profile/:id', requireLogin, async (req, res) => {
+// … profiel ophalen en renderen …
+}); voor als je wilt profiel zien moet je inlogen
+
+![Screenshot 2025-06-12 at 14.31.02.png](attachment:ebcaea86-b12e-42ce-803d-631ca147758e:Screenshot_2025-06-12_at_14.31.02.png)
+
+als ik nu inlog zie ik dit
