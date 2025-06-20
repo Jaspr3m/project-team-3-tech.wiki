@@ -144,5 +144,36 @@ Om te zorgen dat de stem van elk teamlid werd gehoord bij het kiezen van ontwerp
 
 Toen we het eens waren over een concept zijn we de onderdelen van de website gaan onderverdelen en begonnen met het coderen van onze componenten.
 
+# Week 4
 
+<html><head></head><body>
+Methode | Route | Beschrijving
+-- | -- | --
+GET | /register | Toon registratie­formulier
+POST | /register | Verwerk registratie, maak nieuwe gebruiker
+GET | /login | Toon inlog­formulier
+POST | /login | Verwerk inlog, zet req.session.userId
+GET | /logout | Vernietig sessie en redirect naar /login
+GET | /loginHome | Toon overzichtspagina vóór inloggen
+GET | /home | Homepage met alle meets
+GET | /profile | Redirect naar eigen profiel /profile/:id
+GET | /profile/:id | Toon profiel­pagina (view of edit modus)
+POST | /profile/:id | Verwerk profiel­update + foto­upload
+GET | /more-meets | Filter- en sorteeroverzicht van alle meets
+GET | /create-meet | Toon “Create Meet” formulier
+POST | /create-meet | Verwerk nieuw meet en sla op in DB
+GET | /api/meets | JSON-API: zoek meets op keyword/address/date
+GET | /notifications | Toon recente notificaties
+
+</body></html>
+
+Omdat onze app een mobiele/web app voor reis­liefhebbers (20–40 jaar) die spontaan nieuwe mensen willen ontmoeten tijdens trips.
+
+Ontdek & join lokale meetups op basis van gedeelde interesses (coffee, fotografie, sport, etc.).
+
+Plan & beheer je eigen events (“meets”) in een paar klikken.
+
+Profiel & voorkeuren stellen je in staat om alleen getagde events te zien die aansluiten op jouw persoonlijke “vibe” (chill, party, mindful…).
+
+Ons doel is om de drempel voor sociaal contact op reis zo laag mogelijk te maken: wél eenvoudig, wél veilig en wél leuk.
 
