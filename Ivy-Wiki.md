@@ -33,8 +33,8 @@ Deze informatie gebruikte ik om te zorgen dat TravelLink overzichtelijk is en da
 
 Conclusie:
 Dankzij dit onderzoek weet ik dat spontane ontmoetingen belangrijk zijn voor reizigers en dat er nog weinig apps zijn die dit goed doen. Daarom richt TravelLink zich volledig op eenvoudige, snelle en spontane ontmoetingen tijdens het reizen.
-#Week 3
-##Ideeën genereren
+# Week 3
+## Ideeën genereren
 ### Lo-fi schermen
 
 Voor mijn lo-fi prototype heb ik de basics schermen van onze app geschets. Is een app waarin gebruikers elkaar kunnen ontmoeten op locatie. Ik maakte schermen voor login, het invullen van reisdata, een homepage met meetings en locaties, een kaart om mensen in de buurt te zien, en een profielpagina. De focus ligt op eenvoud. 
@@ -49,7 +49,7 @@ versie 2
 
 
 ![Stijlblad v2](https://github.com/user-attachments/assets/bebb1b87-6fa9-4cd4-a017-4e30149243e4)
-
+# Week 4
 # Api
 
 📘 API (in server.js)
@@ -96,12 +96,25 @@ bron: https://ejs.co/#docs
 # Update0ne etc
 <img width="755" alt="Screenshot 2025-06-19 at 12 26 18" src="https://github.com/user-attachments/assets/9445adc6-98b5-421b-8b13-7871192581f9" />
 bron: https://www.mongodb.com/docs/manual/tutorial/insert-documents/
+# Week 5
 # Multer / Bestand (Foto's) uploaden
 
 <img width="727" alt="Screenshot 2025-06-19 at 12 27 15" src="https://github.com/user-attachments/assets/c489a9a3-21f1-426d-a5cb-8a005c4722a2" />
 
 bron: https://www.npmjs.com/package/multer  
 
-# Navbar hightlighten (.active) 
+# Week 6 
+## Feedback & iteraties
+
+<img width="562" alt="Screenshot 2025-06-20 at 02 42 27" src="https://github.com/user-
+<img width="604" alt="Screenshot 2025-06-20 at 02 43 03" src="https://github.com/user-attachments/assets/f24ae79f-9637-4dfc-bda0-043d3f6a4d9f" />
+attachments/assets/03fa98a1-6553-4267-b8e5-3758d24f11ad" />
+<img width="562" alt="Screenshot 2025-06-20 at 02 42 44" src="https://github.com/user-attachments/assets/0797bd09-4435-41c5-94bf-90f4571cd388" />
+<img width="604" alt="Screenshot 2025-06-20 at 02 43 13" src="https://github.com/user-attachments/assets/b1a45a84-97ce-4ac5-b203-2cfdb2293d33" />
+## Navbar hightlighten (.active) 
 bron: https://www.youtube.com/watch?v=mP2LnkOqLHk 
+
+<img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
+
+
 
