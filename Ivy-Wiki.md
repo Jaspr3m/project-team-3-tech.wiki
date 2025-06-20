@@ -1,6 +1,6 @@
 # Week2
 ## Onderzoek: 
-## Persona versie 1
+### Persona versie 1
 
 <img width="827" alt="Screenshot 2025-05-12 at 12 58 04" src="https://github.com/user-attachments/assets/240890d3-9d9a-4ede-b70a-50e748959ae3" />
 
@@ -41,7 +41,7 @@ Voor mijn lo-fi prototype heb ik de basics schermen van onze app geschets. Is ee
 
 ![lofi](https://github.com/user-attachments/assets/3a4c5a5f-e610-410e-974b-5d7c2390aa36)
 
-##Stijlblad
+### Stijlblad
 
 <img width="928" alt="Screenshot 2025-05-14 at 18 24 19" src="https://github.com/user-attachments/assets/99380fef-2ace-4091-a9a7-dc344696b7b5" />
 versie 2
@@ -50,7 +50,7 @@ versie 2
 
 ![Stijlblad v2](https://github.com/user-attachments/assets/bebb1b87-6fa9-4cd4-a017-4e30149243e4)
 # Week 4
-# Api
+## Api
 
 📘 API (in server.js)
 
@@ -104,7 +104,7 @@ bron: https://www.mongodb.com/docs/manual/tutorial/insert-documents/
 bron: https://www.npmjs.com/package/multer  
 
 # Week 5
-## Feedback & iteraties
+### Feedback & iteraties
 
 <img width="562" alt="Screenshot 2025-06-20 at 02 42 27" src="https://github.com/user-attachments/assets/03fa98a1-6553-4267-b8e5-3758d24f11ad" />
 <img width="604" alt="Screenshot 2025-06-20 at 02 43 03" src="https://github.com/user-attachments/assets/f24ae79f-9637-4dfc-bda0-043d3f6a4d9f" />
