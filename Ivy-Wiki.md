@@ -1,10 +1,9 @@
-# Persona versie 1
+# Onderzoek: 
+## Persona versie 1
 
 <img width="827" alt="Screenshot 2025-05-12 at 12 58 04" src="https://github.com/user-attachments/assets/240890d3-9d9a-4ede-b70a-50e748959ae3" />
 
 ## Deskresearch
-### Ivy 
-
 Voor de app TravelLink heb ik online onderzoek gedaan om beter te begrijpen waarom spontane ontmoetingen tijdens reizen belangrijk zijn. Dit onderzoek heb ik gebruikt om de functies en het ontwerp van mijn app beter te maken.
 
 Ik kwam op de website van Skyscanner een interessant onderzoek tegen. Zij zeggen dat mensen spontane reizen leuker vinden dan reizen die lang van tevoren gepland zijn:
@@ -34,18 +33,21 @@ Deze informatie gebruikte ik om te zorgen dat TravelLink overzichtelijk is en da
 Conclusie:
 Dankzij dit onderzoek weet ik dat spontane ontmoetingen belangrijk zijn voor reizigers en dat er nog weinig apps zijn die dit goed doen. Daarom richt TravelLink zich volledig op eenvoudige, snelle en spontane ontmoetingen tijdens het reizen.
 
-
-# Lo-fi schermen
+#Ideeën genereren
+## Lo-fi schermen
 
 Voor mijn lo-fi prototype heb ik de basics schermen van onze app geschets. Is een app waarin gebruikers elkaar kunnen ontmoeten op locatie. Ik maakte schermen voor login, het invullen van reisdata, een homepage met meetings en locaties, een kaart om mensen in de buurt te zien, en een profielpagina. De focus ligt op eenvoud. 
 
 ![lofi](https://github.com/user-attachments/assets/3a4c5a5f-e610-410e-974b-5d7c2390aa36)
 
-# Stijlblad
+##Stijlblad
 
 <img width="928" alt="Screenshot 2025-05-14 at 18 24 19" src="https://github.com/user-attachments/assets/99380fef-2ace-4091-a9a7-dc344696b7b5" />
 versie 2
 ![Stijlblad v2](https://github.com/user-attachments/assets/e68c636d-4df2-479f-af53-1f9f0ff8cbfe)
+Versie 3
+![Stijlblad v2](https://github.com/user-attachments/assets/f8880cf8-3685-4eda-817a-fc01e9251071)
+
 
 # Api
 
@@ -102,24 +104,3 @@ bron: https://www.npmjs.com/package/multer
 # Navbar hightlighten (.active) 
 bron: https://www.youtube.com/watch?v=mP2LnkOqLHk 
 
-![Screenshot 2025-05-22 at 16.57.29.png](attachment:a82ef5bd-2514-4137-aa22-32e8ef838ec8:Screenshot_2025-05-22_at_16.57.29.png)
-
-![Screenshot 2025-05-22 at 16.57.32.png](attachment:22606d73-79ac-46d9-8d20-acba8772681b:Screenshot_2025-05-22_at_16.57.32.png)
-
-Code van multer voor het uploaden vna foto: https://www.npmjs.com/package/multer 
-
-![Screenshot 2025-06-05 at 01.55.57.png](attachment:9d18c4fa-e531-4f61-9356-bd986f954655:Screenshot_2025-06-05_at_01.55.57.png)
-
-![Screenshot 2025-06-05 at 02.02.46.png](attachment:28308bf1-7337-4389-9e17-17fd2b7a7f4c:Screenshot_2025-06-05_at_02.02.46.png)
-
-![Screenshot 2025-06-11 at 21.05.48.png](attachment:e679daa1-45a3-4263-80cc-8bf81fe18b4f:Screenshot_2025-06-11_at_21.05.48.png)
-
-multer installeren: https://github.com/expressjs/multer 
-
-app.get('/profile/:id', requireLogin, async (req, res) => {
-// … profiel ophalen en renderen …
-}); voor als je wilt profiel zien moet je inlogen
-
-![Screenshot 2025-06-12 at 14.31.02.png](attachment:ebcaea86-b12e-42ce-803d-631ca147758e:Screenshot_2025-06-12_at_14.31.02.png)
-
-als ik nu inlog zie ik dit
