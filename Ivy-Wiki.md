@@ -41,6 +41,7 @@ Voor mijn lo-fi prototype heb ik de basics schermen van onze app geschets. Is ee
 
 ![lofi](https://github.com/user-attachments/assets/3a4c5a5f-e610-410e-974b-5d7c2390aa36)
 
+### Me - fi
 ### Stijlblad
 
 <img width="928" alt="Screenshot 2025-05-14 at 18 24 19" src="https://github.com/user-attachments/assets/99380fef-2ace-4091-a9a7-dc344696b7b5" />
@@ -118,8 +119,12 @@ bron: https://www.youtube.com/watch?v=mP2LnkOqLHk
 <img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
 
 # Week 6
+aanpassingen feedback
 # Week 7
+merge conflics en shit
 # Week 8
+notfications en styling 
 # Week 9
+Eindproduct mn deel 
 
 
