@@ -35,13 +35,16 @@ Belangrijke mijlpaal: ik heb de matching functionaliteit gebouwd in Express.js. 
 👉 Screenshot: Matching logica in je JS code + testoutput of match-resultaat op de site.
 
 # Week 8
+## Styling andere plekken
 Validatie toegevoegd aan formulieren (login/registratie). Daarnaast werkte ik aan gebruikersprofielen en match-overzichten. De site werd ook responsief gemaakt voor mobiel.
 👉 Screenshot: Formulier met foutmelding, responsive weergave op mobiel en desktop.
 
 # Week 9
+## 
 Gebruikerstests gedaan: hoe ervaren mensen de matching, werkt alles intuïtief? Op basis daarvan heb ik kleine verbeteringen doorgevoerd. Ook heb ik bugs opgelost en edge-cases getest (zoals geen matches of dubbele accounts).
 👉 Screenshot: Feedbacknotities van tests + aangepaste onderdelen van site.
 
 # Week 10
+## 
 Laatste week: polish! Alle onderdelen netjes afgewerkt, kleine details verbeterd, documentatie geschreven en een demo voorbereid voor de eindpresentatie.
 👉 Screenshot: Demo van de site (bv. een schermopname) + korte uitleg over de matchinglogica (bijv. flowdiagram of commentaar in code).
