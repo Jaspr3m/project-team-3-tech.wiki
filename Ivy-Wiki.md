@@ -128,6 +128,16 @@ The subject is a quiet corner on a little street, where morning light filters th
 
 Post-processed with punchy saturation, vivid but tasteful colours, ultra-crisp sharpness, and editorial style shadows. A touch of film grain. Styled like a still from an A24 travel documentary, intimate, cinematic, absolutely deliberate.
 ![meetspicture](https://github.com/user-attachments/assets/508c6d78-d51b-4e83-8c9a-d5d8bc433d64)
+#### home page 
+https://chatgpt.com/s/m_6856228e5abc8191abcc92904d08739a 
+prompt: MAKE ME: A crisp overhead flat lay photograph captured on a Leica Q2 with a 50mm prime lens, f/8 for full-frame sharpness and shadow detail. The scene is composed with high contrast and generous negative space, designed for graphic impact. Framed with a city map slightly unfolded,food , something for activities, a pair of sunglasses, and a takeaway coffee cup gently placed on a textured stone pavement. Soft shadow lines suggesting early morning light in a European street.
+
+The branded passport cover has “TRAVELINK” written on it in a bold, sans-serif font, sky blue color, all caps, geometric and condensed, resembling 'Compacta Bold'.
+
+The subject captures travel essentials arranged with dynamic tension as if frozen in time. Lighting is soft yet bright, mimicking morning golden hour. Slight color grading for nostalgic warmth. Earthy browns, muted blues, warm taupes, natural whites, soft gold accents.
+
+Post-processed with punchy saturation, vivid but elegant colours, ultra-crisp sharpness, and editorial style shadows. A touch of film grain. Styled like a still from an A24 travel documentary, intimate, cinematic, absolutely deliberate. (in landscape)
+![travelinkhome](https://github.com/user-attachments/assets/876982dd-31e1-461d-83b8-86df50ba684e)
 
 aanpassingen feedback
 # Week 7
