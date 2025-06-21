@@ -1,52 +1,39 @@
 # Week 1
-Kennismaking met het team en een eerste introductie van het project.
-Begonnen met deskresearch naar vergelijkbare matchingplatforms en gebruikersbehoeften.
+De eerste week begon met een warme kennismaking met het team. We kregen uitleg over het project en wat er van ons werd verwacht. Ik begon met deskresearch: hoe werken andere matchingwebsites? Welke functies zijn cruciaal voor gebruikers?
+👉 Screenshot: Foto van teammeeting (indien mogelijk) of een Notion/document met je deskresearch.
 
 # Week 2
-Vervolg op de deskresearch.
-Onderzoek gedaan naar user flows, interactiepatronen en technische oplossingen bij andere platforms.
-Daarnaast ideeën besproken met collega’s over mogelijke functies en aanpak.
+Ik verdiepte me verder in bestaande platforms en heb een aantal best practices verzameld. Dit hielp me om een duidelijker beeld te krijgen van welke interactiepatronen en visuele elementen gebruikers gewend zijn.
+👉 Screenshot: Moodboard of verzameling van platformvoorbeelden die je hebt geanalyseerd.
 
 # Week 3
-Start gemaakt met wireframes in Figma.
-Low-level structuur opgezet om de basis van de gebruikerservaring te visualiseren.
-Eerste schetsen besproken met de developers en feedback verwerkt.
+Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hield het nog basic — vooral gericht op structuur en logica van de flow. In overleg met collega’s heb ik een aantal iteraties gedaan.
+👉 Screenshot: Figma wireframes of schetsen.
 
 # Week 4
-Begonnen aan de lo-fi designs in Figma.
-Eerste backend tests opgezet nadat de serverstructuur met Express.js stond.
-Routering getest en een eenvoudige API opgezet voor het ophalen van gebruikersgegevens.
+Ik zette de eerste lo-fi designs op en begon tegelijkertijd met het testen van de backend in Express.js. De eerste routes stonden en ik kon al data ophalen via een eenvoudige API.
+👉 Screenshot: Lo-fi Figma designs + stukje backend code (bv. route in Express).
 
 # Week 5
-Start gemaakt met het ME-FI ontwerp in Figma: uitgebreidere visualisaties met componenten en kleuren.
-Back-end verder opgezet inclusief user authenticatie.
-Front-end begonnen in HTML/CSS met herbruikbare componenten en basislay-out.
+Ik werkte aan het me-fi prototype in Figma: iets meer visuele aankleding, consistente componenten en kleuren. Aan de technische kant: gebruikersauthenticatie opgezet in Express en begonnen met het bouwen van de front-end.
+👉 Screenshot: Figma ME-FI scherm + registratie/login pagina in HTML/CSS.
 
 # Week 6
-Overgang naar de HI-FI designs. Kleuren, typografie en branding toegepast in Figma.
-Front-end uitgebreid met interactieve elementen en animaties.
-Express.js routes gekoppeld aan front-end, zodat gebruikersdata correct werd geladen.
+Deze week stond in het teken van het uitwerken van het hi-fi ontwerp. De look & feel kwam nu echt tot leven. Tegelijkertijd heb ik front-end functionaliteiten verder uitgebreid en de connectie met de Express-routes verbeterd.
+👉 Screenshot: Figma HI-FI mockup + front-end code snippet.
 
 # Week 7
-Matching functionaliteit gebouwd in de back-end met Express.js.
-Gebruikers worden gekoppeld op basis van gedeelde voorkeuren/interesses.
-Data getest met dummy profielen om de betrouwbaarheid van de matching te controleren.
-Feedbacksessie met het team om logica toe te lichten en te verbeteren.
+Belangrijke mijlpaal: ik heb de matching functionaliteit gebouwd in Express.js. Gebruikers worden automatisch gekoppeld op basis van voorkeuren. Ik heb tests uitgevoerd met dummydata en dit gedeeld met het team voor feedback.
+👉 Screenshot: Matching logica in je JS code + testoutput of match-resultaat op de site.
 
 # Week 8
-Validatie toegevoegd aan forms (registratie, login).
-Sessies en cookies opgezet met express-session voor gebruikersauthenticatie.
-Start gemaakt met de profielpagina's en overzicht van matches.
-Design en dev samengebracht voor responsive elementen.
+Validatie toegevoegd aan formulieren (login/registratie). Daarnaast werkte ik aan gebruikersprofielen en match-overzichten. De site werd ook responsief gemaakt voor mobiel.
+👉 Screenshot: Formulier met foutmelding, responsive weergave op mobiel en desktop.
 
 # Week 9
-Gebruikstests uitgevoerd met focus op matchingervaring en gebruikersfeedback verzameld.
-Bugfixes doorgevoerd en meerdere edge-cases getest binnen het matchingsysteem.
-A/B test voorbereid voor verschillende matchingcriteria.
-Figma prototype up-to-date gebracht met de nieuwste wijzigingen.
+Gebruikerstests gedaan: hoe ervaren mensen de matching, werkt alles intuïtief? Op basis daarvan heb ik kleine verbeteringen doorgevoerd. Ook heb ik bugs opgelost en edge-cases getest (zoals geen matches of dubbele accounts).
+👉 Screenshot: Feedbacknotities van tests + aangepaste onderdelen van site.
 
 # Week 10
-Laatste polish van zowel front-end als back-end.
-Eindpresentatie voorbereid inclusief demo van het matchingproces.
-Documentatie geschreven over de matching logica, Express-structuur en designkeuzes.
-Tevreden terugblik op het project en persoonlijke leerpunten opgeschreven.
+Laatste week: polish! Alle onderdelen netjes afgewerkt, kleine details verbeterd, documentatie geschreven en een demo voorbereid voor de eindpresentatie.
+👉 Screenshot: Demo van de site (bv. een schermopname) + korte uitleg over de matchinglogica (bijv. flowdiagram of commentaar in code).
