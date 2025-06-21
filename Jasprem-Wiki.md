@@ -14,8 +14,9 @@ Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hiel
 👉 Screenshot: Figma wireframes of schetsen.
 
 # Week 4
-## Start lo-fi + testing backend
+## Start lo-fi 
 Ik zette de eerste lo-fi designs op en begon tegelijkertijd met het testen van de backend in Express.js. De eerste routes stonden en ik kon al data ophalen via een eenvoudige API.
+## Testing backend
 👉 Screenshot: Lo-fi Figma designs + stukje backend code (bv. route in Express).
 
 # Week 5
@@ -29,7 +30,7 @@ Deze week stond in het teken van het uitwerken van het hi-fi ontwerp. De look & 
 👉 Screenshot: Figma HI-FI mockup + front-end code snippet.
 
 # Week 7
-## 
+## Matching function complete
 Belangrijke mijlpaal: ik heb de matching functionaliteit gebouwd in Express.js. Gebruikers worden automatisch gekoppeld op basis van voorkeuren. Ik heb tests uitgevoerd met dummydata en dit gedeeld met het team voor feedback.
 👉 Screenshot: Matching logica in je JS code + testoutput of match-resultaat op de site.
 
