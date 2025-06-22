@@ -135,16 +135,19 @@ Versie 1:
 
 <img width="562" alt="Screenshot 2025-06-20 at 02 42 44" src="https://github.com/user-attachments/assets/0797bd09-4435-41c5-94bf-90f4571cd388" />
 <img width="604" alt="Screenshot 2025-06-20 at 02 43 13" src="https://github.com/user-attachments/assets/b1a45a84-97ce-4ac5-b203-2cfdb2293d33" />
+
+<img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
+
 Versie 2: We verdelen goed de taken en grotendeels de styling door 1 iemand gedaan.  
+
 <img width="407" alt="Screenshot 2025-06-22 at 23 11 47" src="https://github.com/user-attachments/assets/f9231ef5-4636-466b-aa62-89bf669d468a" />
 <img width="407" alt="Screenshot 2025-06-22 at 23 14 40" src="https://github.com/user-attachments/assets/3bdc29a6-0282-4874-892a-dd62e70f9552" />
 <img width="407" alt="Screenshot 2025-06-22 at 23 14 53" src="https://github.com/user-attachments/assets/7eb20bab-4529-4434-9a28-167e680f8022" />
-<img width="407" alt="Screenshot 2025-06-22 at 23 15 19" src="https://github.com/user-attachments/assets/f9056664-3b41-44fc-ab2c-a7a1b26ac633" />
+
 
 ## Navbar hightlighten (.active) 
 bron: https://www.youtube.com/watch?v=mP2LnkOqLHk 
-
-<img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
+<img width="407" alt="Screenshot 2025-06-22 at 23 15 19" src="https://github.com/user-attachments/assets/f9056664-3b41-44fc-ab2c-a7a1b26ac633" />
 
 ## Foto's in onze app
 chatgpt.com ](https://chat.openai.com/) prompt:
