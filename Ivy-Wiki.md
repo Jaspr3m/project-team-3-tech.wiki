@@ -33,25 +33,35 @@ Deze informatie gebruikte ik om te zorgen dat TravelLink overzichtelijk is en da
 
 Conclusie:
 Dankzij dit onderzoek weet ik dat spontane ontmoetingen belangrijk zijn voor reizigers en dat er nog weinig apps zijn die dit goed doen. Daarom richt TravelLink zich volledig op eenvoudige, snelle en spontane ontmoetingen tijdens het reizen.
-# Week 3
-## Ideeën genereren
+
+# Week 3 Conceptontwikkeling
+
+In de derde week heb ik de eerste schetsen en concepten uitgewerkt op basis van mijn onderzoek. Ik maakte low-fi wireframes waarin de belangrijkste schermen zoals de login, homepage, location en profielpagina aan bod kwamen. Deze schetsen zijn heel basic en gericht op het vastleggen van de gebruikersflow zonder kleuren of styling nog.
+
+Daarna werkte ik de wireframes uit naar me-fi versies (deels). 
+
+<img width="817" alt="Screenshot 2025-06-21 at 14 03 54" src="https://github.com/user-attachments/assets/b98980f5-7021-4357-aa8c-e297e684b426" />
+
+Deze stap hielp mij om het concept tastbaarder te maken, feedback te verzamelen en de basis te leggen voor verdere ontwikkeling.
+
 ### Lo-fi schermen
 
-Voor mijn lo-fi prototype heb ik de basics schermen van onze app geschets. Is een app waarin gebruikers elkaar kunnen ontmoeten op locatie. Ik maakte schermen voor login, het invullen van reisdata, een homepage met meetings en locaties, een kaart om mensen in de buurt te zien, en een profielpagina. De focus ligt op eenvoud. 
+Voor mijn lo-fi prototype heb ik de basics schermen geschets. Is een app waarin gebruikers elkaar kunnen ontmoeten op locatie. Ik maakte schermen voor login, het invullen van reisdata, een homepage met meetings en locaties, een kaart om mensen in de buurt te zien, en een profielpagina. De focus ligt op eenvoud. 
 
 ![lofi](https://github.com/user-attachments/assets/3a4c5a5f-e610-410e-974b-5d7c2390aa36)
 
-### Me - fi
 ### Stijlblad
+In totaal 2 versies van stijblad, we gebruiken pastelroze tinten en zachte, neutrale achtergronden die bijdragen aan een rustige en moderne uitstraling. Ook zorgde ik voor consistente lettertypen en een duidelijke hiërarchie in tekstgroottes.
 
 <img width="928" alt="Screenshot 2025-05-14 at 18 24 19" src="https://github.com/user-attachments/assets/99380fef-2ace-4091-a9a7-dc344696b7b5" />
 versie 2
 
-
-
 ![Stijlblad v2](https://github.com/user-attachments/assets/bebb1b87-6fa9-4cd4-a017-4e30149243e4)
 # Week 4
 ## Api
+Daarnaast deed ik onderzoek naar het modulair inrichten van routes met Express Router, wat mijn code overzichtelijker en makkelijker onderhoudbaar maakt. Ook verdiepte ik me in de officiële MongoDB methodes voor het toevoegen en aanpassen van documenten, zoals insertOne().
+
+Met deze basis kon ik profielbeheer in mijn app mogelijk maken, wat belangrijk is voor de match functie.
 
 📘 API (in server.js)
 
@@ -61,6 +71,7 @@ GET | /create-test-profile | Maakt een testgebruiker aan
 GET | /profile/:id | Laat profiel van 1 gebruiker zien
 POST | /profile/:id | Slaat veranderingen op in het profiel
   |   |  
+
 # Onderzoek router die database ophalen onderzoek 
 
 <img width="876" alt="Screenshot 2025-05-22 at 15 18 54" src="https://github.com/user-attachments/assets/d59fabe9-0016-4069-8f7d-20d7a956034b" />
@@ -82,7 +93,9 @@ bron: https://expressjs.com/en/guide/routing.html
 <img width="839" alt="Screenshot 2025-06-19 at 12 24 26" src="https://github.com/user-attachments/assets/3530a3a6-29c7-4dde-9fa2-17f43e1dfec5" />
 
 bron: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
+
 # Tags
+Ik heb research gedaan naar hoe ik tags moet schrijven in mijn EJS
 - `<%` 'Scriptlet' tag, for control-flow, no output
 - `<%_` ‘Whitespace Slurping’ Scriptlet tag, strips all whitespace before it
 - `<%=` Outputs the value into the template (HTML escaped)
@@ -100,26 +113,40 @@ bron: https://www.mongodb.com/docs/manual/tutorial/insert-documents/
 # Week 5
 # Multer / Bestand (Foto's) uploaden
 
+In deze fase implementeerde ik de mogelijkheid om profielfoto’s te uploaden via Multer. Ik stelde de opslaglocatie en bestandsnaamconfiguratie in zodat uploads in een aparte map met unieke namen worden opgeslagen. Ik beperkte de bestandsgrootte tot 2 MB en filterde zodat alleen afbeeldingen geaccepteerd worden. Deze keuzes zorgen voor veiligheid en gebruiksgemak.
+
 <img width="727" alt="Screenshot 2025-06-19 at 12 27 15" src="https://github.com/user-attachments/assets/c489a9a3-21f1-426d-a5cb-8a005c4722a2" />
 
 bron: https://www.npmjs.com/package/multer  
 
-# Week 5
+# Week 5 en 6
 ### Feedback & iteraties
+In week 5 en 6 heb ik gewerkt aan de visuele branding van de app. Ik maakte gebruik van AI-gegenereerde foto’s die aansluiten bij de sfeer die ik wil neerzetten: een rustige, natuurlijke uitstraling met warme donker tinten en zachte pastels. 
 
+Voor de homepagina maakte ik een setting met reisaccessoires zoals een plattegrond, koffie en een zonnebril, gefotografeerd in zacht ochtendlicht. De gekozen typografie is strak, geometrisch en modern, wat goed past bij het minimalistische design.
+
+Deze visuele elementen helpen de app te onderscheiden en versterken de merkidentiteit.
+
+Daarnaast kreeg ik feedback van docenten. Zij wezen op inconsistenties in kleurgebruik en stijl in ons app, het ontbreken van een duidelijke highlight in de navigatie, en problemen met de placeholder tekst in de zoekbalk. Deze feedback heb ik verwerkt door de styling te overnemen (LoginHome, Login, Homepage: navbar desktop, navbar mobile, profile page. Ook om de stijlgids ontwerp te versterken. 
+Versie 1:
 <img width="562" alt="Screenshot 2025-06-20 at 02 42 27" src="https://github.com/user-attachments/assets/03fa98a1-6553-4267-b8e5-3758d24f11ad" />
 <img width="604" alt="Screenshot 2025-06-20 at 02 43 03" src="https://github.com/user-attachments/assets/f24ae79f-9637-4dfc-bda0-043d3f6a4d9f" />
 
 <img width="562" alt="Screenshot 2025-06-20 at 02 42 44" src="https://github.com/user-attachments/assets/0797bd09-4435-41c5-94bf-90f4571cd388" />
 <img width="604" alt="Screenshot 2025-06-20 at 02 43 13" src="https://github.com/user-attachments/assets/b1a45a84-97ce-4ac5-b203-2cfdb2293d33" />
+Versie 2: We verdelen goed de taken en grotendeels de styling door 1 iemand gedaan.  
+<img width="407" alt="Screenshot 2025-06-22 at 23 11 47" src="https://github.com/user-attachments/assets/f9231ef5-4636-466b-aa62-89bf669d468a" />
+<img width="407" alt="Screenshot 2025-06-22 at 23 14 40" src="https://github.com/user-attachments/assets/3bdc29a6-0282-4874-892a-dd62e70f9552" />
+<img width="407" alt="Screenshot 2025-06-22 at 23 14 53" src="https://github.com/user-attachments/assets/7eb20bab-4529-4434-9a28-167e680f8022" />
+<img width="407" alt="Screenshot 2025-06-22 at 23 15 19" src="https://github.com/user-attachments/assets/f9056664-3b41-44fc-ab2c-a7a1b26ac633" />
 
-### Navbar hightlighten (.active) 
+## Navbar hightlighten (.active) 
 bron: https://www.youtube.com/watch?v=mP2LnkOqLHk 
 
 <img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
 
-# Week 6
-## Styling 
+## Foto's in onze app
+
 Foto genereerd door chatgpt met prompt: A crisp overhead flat lay photograph captured on a Leica Q2 with a 50mm prime lens, f/8 for full-frame sharpness and shadow detail. The scene is composed with high contrast and generous negative space, designed for graphic impact. Framed with two coffee cups gently placed on a small round street café table, one slightly tilted, a pair of sunglasses resting nearby, caught mid-moment against a soft, muted cobblestone backdrop.
 
 The branded white ceramic cups have "MEET'S" written on them in a bold, sans-serif font, deep forest green, all caps, geometric and condensed, resembling ‘Compacta Bold’.
@@ -139,12 +166,39 @@ The subject captures travel essentials arranged with dynamic tension as if froze
 Post-processed with punchy saturation, vivid but elegant colours, ultra-crisp sharpness, and editorial style shadows. A touch of film grain. Styled like a still from an A24 travel documentary, intimate, cinematic, absolutely deliberate. (in landscape)
 ![travelinkhome](https://github.com/user-attachments/assets/876982dd-31e1-461d-83b8-86df50ba684e)
 
-aanpassingen feedback
-# Week 7
-merge conflics en shit
+# Week 6
+In deze week richtte ik me op het verbeteren van de samenwerking binnen het team. We spraken af om dagelijks kort te mergen en code te reviewen om conflicts te voorkomen. 
+<img width="1013" alt="Screenshot 2025-06-22 at 23 25 20" src="https://github.com/user-attachments/assets/ad1862cf-43e2-4496-9dba-8de2d909e5ce" />
+En omdat we de veel merge conflicts aan het begin moesten resolven en niet goed hebben resolved daardoor is onze server.js in dev branch code heel lang, slordig en niet meer overzichtelijk wat de oude code zijn of de nieuwe code. Bestanden in /views ipv in /view (zoals wat we eerst hadden afgesproken) etc. Vandaar gaan we op mijn branch /profile verder werken met zijn alle omdat ik de laatste styling heb. En van mijn branch pushen het eindproduct het naar "main". 
 # Week 8
-notfications en styling 
+
+In week 8 wilden we eigenlijk meldingen maken voor vriendschapsverzoeken, joined meets en nieuwe meetings die gemaakt werden. Helaas hadden we er niet genoeg tijd voor en doordat Laurens location wilde doen en vaak niet aanwezig was hebben we ook niet zo veel tijd voor. 
+
+Maakte Jasprem een nieuwe functie op de meet-overview pagina, die heet “Who could you match with?”. Hiermee kunnen gebruikers zien wie er goed bij een meeting past. Dit maakt het makkelijker om nieuwe mensen te ontmoeten en connecties te leggen.
+<img width="425" alt="Screenshot 2025-06-22 at 23 52 56" src="https://github.com/user-attachments/assets/45496b97-2964-406e-a989-b9c8cccb22db" />
+<img width="425" alt="Screenshot 2025-06-22 at 23 58 25" src="https://github.com/user-attachments/assets/b29ab814-51e4-42fd-be5d-f8b9171741cd" />
+
+Samen met Ryan werkte ik aan een pop-up voor de gastfunctie en een log-out knop. Dit is handig voor mensen die de app willen gebruiken zonder een account of even snel willen uitloggen. Ik zorgde er ook voor dat alles er mooi uitziet en goed werkt op verschillende apparaten, dus ik maakte de styling en zorgde dat het responsive is.
+
+Daarvoor kreeg ik feedback van Berry dat er een leeftijdsveld (“Age”) moest komen. Omdat Jasprem al een profiel-setup had gemaakt, heb ik mijn code met zijn code gecombineerd zodat de leeftijd ook toegevoegd en opgeslagen kon worden.
+
+Door deze samenwerking en feedback hebben we de app een stuk beter en gebruiksvriendelijker gemaakt.
+
+<img width="1199" alt="Screenshot 2025-06-22 at 23 33 42" src="https://github.com/user-attachments/assets/29ddfbf5-31d7-4b5a-a928-5826e120e1b4" />
+
+in profile.ejs is mijn code vanaf line 1 tot 92 en Jasprem vanaf line 92 tot 149. 
+<img width="1003" alt="Screenshot 2025-06-22 at 23 37 06" src="https://github.com/user-attachments/assets/68a2788a-9644-446e-8041-f4ac47a14b58" />
+styling pop ups heb ik verder styled en laatste dingetjes verbeteren zoals /meet-overview responsive maken, back to home button. 
+
+<img width="425" alt="Screenshot 2025-06-23 at 00 00 28" src="https://github.com/user-attachments/assets/33a0f096-f772-432f-9dc9-837ecbdec162" />
+<img width="425" alt="Screenshot 2025-06-23 at 00 01 29" src="https://github.com/user-attachments/assets/e3af4aca-ac73-4756-b5a2-823de9de76a5" />
+<img width="425" alt="Screenshot 2025-06-23 at 00 01 45" src="https://github.com/user-attachments/assets/200f55e7-225d-486c-b081-a100ef5f8817" />
+
+
 # Week 9
-Eindproduct mn deel 
+In de laatste fase heb ik mijn deel afgerond: een volledig werkende profielpagina waarop gebruikers hun gegevens kunnen invullen, foto’s uploaden, tags en bio toevoegen, en voorkeuren zoals leeftijd en gender kunnen instellen. De pagina is responsive en sluit goed aan op het ontwerp van de rest van de app.
+
+<img width="1354" alt="Screenshot 2025-06-23 at 00 07 15" src="https://github.com/user-attachments/assets/1eaa5e4b-8f6b-4813-a35a-f15305df84aa" />
+
 
 
