@@ -56,7 +56,8 @@ In totaal 2 versies van stijblad, we gebruiken pastelroze tinten en zachte, neut
 <img width="928" alt="Screenshot 2025-05-14 at 18 24 19" src="https://github.com/user-attachments/assets/99380fef-2ace-4091-a9a7-dc344696b7b5" />
 versie 2
 
-![Stijlblad v2](https://github.com/user-attachments/assets/bebb1b87-6fa9-4cd4-a017-4e30149243e4)
+![Stijlblad v2](https://github.com/user-attachments/assets/aba39fdc-25ec-4f28-adbd-741001d74588)
+
 # Week 4
 ## Api
 Daarnaast deed ik onderzoek naar het modulair inrichten van routes met Express Router, wat mijn code overzichtelijker en makkelijker onderhoudbaar maakt. Ook verdiepte ik me in de officiële MongoDB methodes voor het toevoegen en aanpassen van documenten, zoals insertOne().
