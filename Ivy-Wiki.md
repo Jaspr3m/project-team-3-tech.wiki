@@ -147,7 +147,7 @@ bron: https://www.youtube.com/watch?v=mP2LnkOqLHk
 <img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
 
 ## Foto's in onze app
-
+chatgpt.com ](https://chat.openai.com/) prompt:
 Foto genereerd door chatgpt met prompt: A crisp overhead flat lay photograph captured on a Leica Q2 with a 50mm prime lens, f/8 for full-frame sharpness and shadow detail. The scene is composed with high contrast and generous negative space, designed for graphic impact. Framed with two coffee cups gently placed on a small round street café table, one slightly tilted, a pair of sunglasses resting nearby, caught mid-moment against a soft, muted cobblestone backdrop.
 
 The branded white ceramic cups have "MEET'S" written on them in a bold, sans-serif font, deep forest green, all caps, geometric and condensed, resembling ‘Compacta Bold’.
@@ -158,6 +158,7 @@ Post-processed with punchy saturation, vivid but tasteful colours, ultra-crisp s
 ![meetspicture](https://github.com/user-attachments/assets/508c6d78-d51b-4e83-8c9a-d5d8bc433d64)
 ### home page 
 https://chatgpt.com/s/m_6856228e5abc8191abcc92904d08739a 
+
 prompt: MAKE ME: A crisp overhead flat lay photograph captured on a Leica Q2 with a 50mm prime lens, f/8 for full-frame sharpness and shadow detail. The scene is composed with high contrast and generous negative space, designed for graphic impact. Framed with a city map slightly unfolded,food , something for activities, a pair of sunglasses, and a takeaway coffee cup gently placed on a textured stone pavement. Soft shadow lines suggesting early morning light in a European street.
 
 The branded passport cover has “TRAVELINK” written on it in a bold, sans-serif font, sky blue color, all caps, geometric and condensed, resembling 'Compacta Bold'.
