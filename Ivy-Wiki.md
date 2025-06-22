@@ -33,6 +33,16 @@ Deze informatie gebruikte ik om te zorgen dat TravelLink overzichtelijk is en da
 
 Conclusie:
 Dankzij dit onderzoek weet ik dat spontane ontmoetingen belangrijk zijn voor reizigers en dat er nog weinig apps zijn die dit goed doen. Daarom richt TravelLink zich volledig op eenvoudige, snelle en spontane ontmoetingen tijdens het reizen.
+Bronnen: 
+Skyscanner. (2023). Onderzoek naar spontane reizen: 77% van de mensen ziet zichzelf als spontane reiziger. https://www.skyscanner.nl/onderzoek-spontane-reizen
+
+Russell, C. (2023). The Travel Psychologist: Spontane ontmoetingen verminderen stress en vergroten zelfvertrouwen. https://thetravelpsychologist.com/spontaniteit-en-reizen
+
+Lonely Planet. (2024). Waarom onverwachte ontmoetingen de hoogtepunten van reizen zijn. https://www.lonelyplanet.com/articles/spontane-reisontmoetingen
+
+Nielsen Norman Group. (2023). Designing mobile apps for social interaction: Keep it simple and fast. https://www.nngroup.com/articles/social-app-usability
+
+
 
 # Week 3 Conceptontwikkeling
 
