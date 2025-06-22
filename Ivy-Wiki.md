@@ -44,13 +44,13 @@ Daarna werkte ik de wireframes uit naar me-fi versies (deels).
 
 Deze stap hielp mij om het concept tastbaarder te maken, feedback te verzamelen en de basis te leggen voor verdere ontwikkeling.
 
-### Lo-fi schermen
+## Lo-fi schermen
 
 Voor mijn lo-fi prototype heb ik de basics schermen geschets. Is een app waarin gebruikers elkaar kunnen ontmoeten op locatie. Ik maakte schermen voor login, het invullen van reisdata, een homepage met meetings en locaties, een kaart om mensen in de buurt te zien, en een profielpagina. De focus ligt op eenvoud. 
 
 ![lofi](https://github.com/user-attachments/assets/3a4c5a5f-e610-410e-974b-5d7c2390aa36)
 
-### Stijlblad
+## Stijlblad
 In totaal 2 versies van stijblad, we gebruiken pastelroze tinten en zachte, neutrale achtergronden die bijdragen aan een rustige en moderne uitstraling. Ook zorgde ik voor consistente lettertypen en een duidelijke hiërarchie in tekstgroottes.
 
 <img width="928" alt="Screenshot 2025-05-14 at 18 24 19" src="https://github.com/user-attachments/assets/99380fef-2ace-4091-a9a7-dc344696b7b5" />
@@ -72,29 +72,29 @@ GET | /profile/:id | Laat profiel van 1 gebruiker zien
 POST | /profile/:id | Slaat veranderingen op in het profiel
   |   |  
 
-# Onderzoek router die database ophalen onderzoek 
+## Onderzoek router die database ophalen onderzoek 
 
 <img width="876" alt="Screenshot 2025-05-22 at 15 18 54" src="https://github.com/user-attachments/assets/d59fabe9-0016-4069-8f7d-20d7a956034b" />
 
 bron: https://www.mongodb.com/resources/languages/mern-stack-tutorial#setting-up-the-react-router 
 
 
-# Insert0ne 
+## Insert0ne 
 
 <img width="839" alt="Screenshot 2025-06-19 at 12 21 19" src="https://github.com/user-attachments/assets/bc7b4573-7539-41b3-a979-a8ed37b9f51e" />
 
 bron: insert0ne: https://www.mongodb.com/docs/manual/reference/method/db.collection.insertOne/
 
 
-# Post en get / Routing
+## Post en get / Routing
 <img width="839" alt="Screenshot 2025-06-19 at 12 23 07" src="https://github.com/user-attachments/assets/15d6f90b-e533-48b8-bbe0-31af9a7670cc" />
 bron: https://expressjs.com/en/guide/routing.html
-# Partials 
+## Partials 
 <img width="839" alt="Screenshot 2025-06-19 at 12 24 26" src="https://github.com/user-attachments/assets/3530a3a6-29c7-4dde-9fa2-17f43e1dfec5" />
 
 bron: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
 
-# Tags
+## Tags
 Ik heb research gedaan naar hoe ik tags moet schrijven in mijn EJS
 - `<%` 'Scriptlet' tag, for control-flow, no output
 - `<%_` ‘Whitespace Slurping’ Scriptlet tag, strips all whitespace before it
@@ -107,11 +107,11 @@ Ik heb research gedaan naar hoe ik tags moet schrijven in mijn EJS
 - `_%>` ‘Whitespace Slurping’ ending tag, removes all whitespace after it
 
 bron: https://ejs.co/#docs
-# Update0ne etc
+## Update0ne etc
 <img width="755" alt="Screenshot 2025-06-19 at 12 26 18" src="https://github.com/user-attachments/assets/9445adc6-98b5-421b-8b13-7871192581f9" />
 bron: https://www.mongodb.com/docs/manual/tutorial/insert-documents/
 # Week 5
-# Multer / Bestand (Foto's) uploaden
+## Multer / Bestand (Foto's) uploaden
 
 In deze fase implementeerde ik de mogelijkheid om profielfoto’s te uploaden via Multer. Ik stelde de opslaglocatie en bestandsnaamconfiguratie in zodat uploads in een aparte map met unieke namen worden opgeslagen. Ik beperkte de bestandsgrootte tot 2 MB en filterde zodat alleen afbeeldingen geaccepteerd worden. Deze keuzes zorgen voor veiligheid en gebruiksgemak.
 
@@ -120,7 +120,7 @@ In deze fase implementeerde ik de mogelijkheid om profielfoto’s te uploaden vi
 bron: https://www.npmjs.com/package/multer  
 
 # Week 5 en 6
-### Feedback & iteraties
+## Feedback & iteraties
 In week 5 en 6 heb ik gewerkt aan de visuele branding van de app. Ik maakte gebruik van AI-gegenereerde foto’s die aansluiten bij de sfeer die ik wil neerzetten: een rustige, natuurlijke uitstraling met warme donker tinten en zachte pastels. 
 
 Voor de homepagina maakte ik een setting met reisaccessoires zoals een plattegrond, koffie en een zonnebril, gefotografeerd in zacht ochtendlicht. De gekozen typografie is strak, geometrisch en modern, wat goed past bij het minimalistische design.
@@ -155,7 +155,7 @@ The subject is a quiet corner on a little street, where morning light filters th
 
 Post-processed with punchy saturation, vivid but tasteful colours, ultra-crisp sharpness, and editorial style shadows. A touch of film grain. Styled like a still from an A24 travel documentary, intimate, cinematic, absolutely deliberate.
 ![meetspicture](https://github.com/user-attachments/assets/508c6d78-d51b-4e83-8c9a-d5d8bc433d64)
-#### home page 
+### home page 
 https://chatgpt.com/s/m_6856228e5abc8191abcc92904d08739a 
 prompt: MAKE ME: A crisp overhead flat lay photograph captured on a Leica Q2 with a 50mm prime lens, f/8 for full-frame sharpness and shadow detail. The scene is composed with high contrast and generous negative space, designed for graphic impact. Framed with a city map slightly unfolded,food , something for activities, a pair of sunglasses, and a takeaway coffee cup gently placed on a textured stone pavement. Soft shadow lines suggesting early morning light in a European street.
 
@@ -167,11 +167,13 @@ Post-processed with punchy saturation, vivid but elegant colours, ultra-crisp sh
 ![travelinkhome](https://github.com/user-attachments/assets/876982dd-31e1-461d-83b8-86df50ba684e)
 
 # Week 6
+## Mergen
 In deze week richtte ik me op het verbeteren van de samenwerking binnen het team. We spraken af om dagelijks kort te mergen en code te reviewen om conflicts te voorkomen. 
 <img width="1013" alt="Screenshot 2025-06-22 at 23 25 20" src="https://github.com/user-attachments/assets/ad1862cf-43e2-4496-9dba-8de2d909e5ce" />
 En omdat we de veel merge conflicts aan het begin moesten resolven en niet goed hebben resolved daardoor is onze server.js in dev branch code heel lang, slordig en niet meer overzichtelijk wat de oude code zijn of de nieuwe code. Bestanden in /views ipv in /view (zoals wat we eerst hadden afgesproken) etc. Vandaar gaan we op mijn branch /profile verder werken met zijn alle omdat ik de laatste styling heb. En van mijn branch pushen het eindproduct het naar "main". 
-# Week 8
 
+# Week 8
+## Matching, pop ups, styling
 In week 8 wilden we eigenlijk meldingen maken voor vriendschapsverzoeken, joined meets en nieuwe meetings die gemaakt werden. Helaas hadden we er niet genoeg tijd voor en doordat Laurens location wilde doen en vaak niet aanwezig was hebben we ook niet zo veel tijd voor. 
 
 Maakte Jasprem een nieuwe functie op de meet-overview pagina, die heet “Who could you match with?”. Hiermee kunnen gebruikers zien wie er goed bij een meeting past. Dit maakt het makkelijker om nieuwe mensen te ontmoeten en connecties te leggen.
@@ -196,6 +198,7 @@ styling pop ups heb ik verder styled en laatste dingetjes verbeteren zoals /meet
 
 
 # Week 9
+## Laatste fase
 In de laatste fase heb ik mijn deel afgerond: een volledig werkende profielpagina waarop gebruikers hun gegevens kunnen invullen, foto’s uploaden, tags en bio toevoegen, en voorkeuren zoals leeftijd en gender kunnen instellen. De pagina is responsive en sluit goed aan op het ontwerp van de rest van de app.
 
 <img width="1354" alt="Screenshot 2025-06-23 at 00 07 15" src="https://github.com/user-attachments/assets/1eaa5e4b-8f6b-4813-a35a-f15305df84aa" />
