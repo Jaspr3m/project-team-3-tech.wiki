@@ -228,7 +228,7 @@ bron: https://webaim.org/resources/contrastchecker/?fcolor=F5F5F5&bcolor=F7A7A8
 
 backend code: 
 
-`// Multer storage configuration
+`_// Multer storage configuration
 const storage = multer.diskStorage({
   destination: (req, file, cb) => {
     cb(null, path.join(__dirname, "uploads"));
@@ -326,5 +326,4 @@ app.get("/create-test-profile", async (req, res) => {
     .collection(process.env.USER_COLLECTION)
     .insertOne(testUser);
   res.send(`Test profile created with ID: ${result.insertedId}`);
-});`
-
+});_`
