@@ -183,7 +183,7 @@ The subject captures travel essentials arranged with dynamic tension as if froze
 Post-processed with punchy saturation, vivid but elegant colours, ultra-crisp sharpness, and editorial style shadows. A touch of film grain. Styled like a still from an A24 travel documentary, intimate, cinematic, absolutely deliberate. (in landscape)
 ![travelinkhome](https://github.com/user-attachments/assets/876982dd-31e1-461d-83b8-86df50ba684e)
 
-# Week 6
+# Week 7
 ## Mergen
 In deze week richtte ik me op het verbeteren van de samenwerking binnen het team. We spraken af om dagelijks kort te mergen en code te reviewen om conflicts te voorkomen. 
 <img width="1013" alt="Screenshot 2025-06-22 at 23 25 20" src="https://github.com/user-attachments/assets/ad1862cf-43e2-4496-9dba-8de2d909e5ce" />
