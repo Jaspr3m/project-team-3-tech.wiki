@@ -232,3 +232,12 @@ bron: https://webaim.org/resources/contrastchecker/?fcolor=F5F5F5&bcolor=F7A7A8
 
 <img width="677" alt="Screenshot 2025-06-23 at 03 29 50" src="https://github.com/user-attachments/assets/4197e17a-b7ad-4b8e-bce7-2efb53b09bec" />
 <img width="677" alt="Screenshot 2025-06-23 at 03 30 13" src="https://github.com/user-attachments/assets/7c71e4df-1ce7-4657-9088-793a68bba593" />
+script:.active class toevoegen
+Footer
+
+<img width="677" alt="Screenshot 2025-06-23 at 03 40 06" src="https://github.com/user-attachments/assets/fc3df07f-443e-4a42-b671-805c4d0db733" />
+
+Header
+
+<img width="677" alt="Screenshot 2025-06-23 at 03 41 26" src="https://github.com/user-attachments/assets/0128cefc-0e7c-4552-bddc-bac88d18c78d" />
+
