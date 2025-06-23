@@ -1,6 +1,41 @@
 # Week 2
-## Kennismaking en desk research
-De eerste week begon met een warme kennismaking met het team. We kregen uitleg over het project en wat er van ons werd verwacht. Ik begon met deskresearch: hoe werken andere matchingwebsites? Welke functies zijn cruciaal voor gebruikers?
+## Desk research
+
+Als ik kijk naar de huidige stand van zaken op het gebied van matching websites en dating apps, merk ik dat gebruikers enerzijds hoopvol zijn over de mogelijkheden, maar anderzijds ook te kampen hebben met aanzienlijke frustraties. Ik heb online diverse bronnen geraadpleegd om een duidelijk beeld te krijgen van wat er speelt.
+
+De Kern van de Kwestie: Wat Spelen er voor Klachten en Behoeften?
+Mijn onderzoek heeft uitgewezen dat de belangrijkste klachten van gebruikers van matching websites draaien om authenticiteit, veiligheid, de effectiviteit van matches en de algehele gebruikerservaring. Mensen zoeken naar een partner, maar lopen vaak tegen muren aan.
+
+Grote frustraties die ik tegenkom:
+
+Nepaccounts en Oplichterij: Dit is een van de meest genoemde problemen. Ik zie talloze meldingen van gebruikers die te maken krijgen met nepprofielen, bots en zelfs "catfishing" of romance scams [Kaspersky], (n.d.), (Datingfraude) (https://www.kaspersky.nl/resource-center/threats/beware-online-dating-scams). Ik lees ook dat fraudeurs vaak proberen om snel buiten de app om te communiceren en om geld vragen onder valse voorwendselen.
+Oppervlakkigheid en "Swipe-cultuur": Veel gebruikers klagen dat apps te veel nadruk leggen op uiterlijk en snelle beslissingen [Odido Blog], (2025), (De 10 beste dating apps van nu.) (https://www.odido.nl/blog/beste-dating-apps/). Ik merk dat dit bijdraagt aan een gebrek aan diepgang en echte connecties.
+"Dating Burn-out" en Tijdrovend Karakter: Ik zie steeds vaker de term "date burn-out" voorbijkomen. Gebruikers voelen zich uitgeput door het constante swipen, het gebrek aan respons, afwijzingen en de tijd die het kost om door profielen te bladeren en gesprekken te voeren [Psyned], (2024), (Date burn-out: wat is het en hoe ga je ermee om?) (https://www.psyned.nl/blog/date-burn-out-wat-is-het-en-hoe-ga-je-ermee-om/). Ook de hoge verwachtingen en de druk om snel een partner te vinden dragen bij aan deze vermoeidheid.
+Slechte Matches en Algoritmes: Ondanks claims van geavanceerde algoritmes, ervaren veel gebruikers dat de voorgestelde matches niet relevant zijn of niet leiden tot echte compatibiliteit. De kwaliteit van het aanbod valt vaak tegen [Radar], (2025), (Hoop en teleurstelling bij gebruik datingapps, 80% vermoedt nepaccounts) (https://radar.avrotros.nl/artikel/hoop-en-teleurstelling-bij-gebruik-datingapps-80-vermoedt-nepaccounts-61449/).
+Privacyzorgen: Er zijn zorgen over hoe datingapps omgaan met persoonlijke gegevens. Ik zie meldingen van kwetsbaarheden en apps die te nieuwsgierig zijn naar persoonlijke informatie, soms zelfs zonder expliciete toestemming voor het delen met advertentienetwerken [Radar], (2021), (Consumentenbond: 'Privacy gebruikers van datingapps niet altijd gewaarborgd') (https://radar.avrotros.nl/artikel/consumentenbond-privacy-gebruikers-van-datingapps-niet-altijd-gewaarborgd-50471/).
+Wat gebruikers wel waarderen en zoeken:
+
+Ondanks de klachten, waarderen gebruikers online matching voor de mogelijkheid om hun sociale cirkel uit te breiden en de algehele toegankelijkheid. Ik zie een duidelijke behoefte aan platforms die:
+
+Focus op Serieuze Relaties: Er is een duidelijke behoefte aan platforms die zich richten op het vinden van langdurige, serieuze relaties, in tegenstelling tot apps die meer neigen naar vluchtige contacten [Odido Blog], (2025), (De 10 beste dating apps van nu.) (https://www.odido.nl/blog/beste-dating-apps/).
+Diepgaande Profielen: Gebruikers waarderen platforms die uitgebreide profielen toestaan met meer informatie dan alleen foto's, zodat ze een beter beeld krijgen van de persoon.
+Snelle Overgang naar Offline: Ik zie een trend waarbij gebruikers het digitale chatten willen verkorten en sneller willen overgaan naar een fysieke ontmoeting.
+Conclusie: De Hoofdfocus voor Mijn Matching Website
+Op basis van mijn onderzoek en de terugkerende pijnpunten van gebruikers, concludeer ik dat de belangrijkste focus voor mijn matching website moet liggen op het opbouwen van vertrouwen en het faciliteren van authentieke, diepgaande connecties.
+
+Dit betekent concreet het volgende:
+
+Prioriteit geven aan Authenticiteit en Veiligheid: Ik moet rigoureuze verificatieprocessen implementeren om nepprofielen en oplichters te weren. Dit kan door middel van foto-verificatie of andere methoden die de identiteit van gebruikers bevestigen. Ik wil dat gebruikers zich veilig voelen en erop kunnen vertrouwen dat ze met echte mensen communiceren. Transparante privacyregels zijn hierbij essentieel.
+Focus op Diepgang, niet op Oppervlakkigheid: Ik wil een platform creëren dat verder gaat dan alleen uiterlijk. Dit kan ik bereiken door uitgebreide profielen aan te moedigen met persoonlijke anekdotes, interesses, waarden en doelen. Het algoritme moet zich richten op compatibiliteit op basis van deze diepere kenmerken, in plaats van alleen op foto's. Ik zou kunnen overwegen om functies te introduceren die gespreksstarters faciliteren die verder gaan dan "hoi, hoe gaat het?".
+Ontmoedigen van "Dating Burn-out" en Stimuleren van Kwaliteit boven Kwantiteit: Ik wil gebruikers aanmoedigen om bewuster om te gaan met hun matches. Dit kan door het aantal dagelijkse swipes of contactmogelijkheden te beperken, of door functies aan te bieden die leiden tot snellere en kwalitatievere offline ontmoetingen, zoals het voorstellen van concrete date-ideeën. Ik wil de druk wegnemen en het proces minder vermoeiend maken.
+Mijn matching website moet een plek zijn waar mensen zich gerespecteerd en veilig voelen, en waar de focus ligt op het vinden van een echte connectie, niet alleen een snelle match. Door deze pijlers centraal te stellen, denk ik dat mijn platform zich positief kan onderscheiden in de huidige markt.
+
+Bronnen:
+[Kaspersky], (n.d.), (Datingfraude) (https://www.kaspersky.nl/resource-center/threats/beware-online-dating-scams)
+[Odido Blog], (2025), (De 10 beste dating apps van nu.) (https://www.odido.nl/blog/beste-dating-apps/)
+[Psyned], (2024), (Date burn-out: wat is het en hoe ga je ermee om?) (https://www.psyned.nl/blog/date-burn-out-wat-is-het-en-hoe-ga-je-ermee-om/)
+[Radar], (2025), (Hoop en teleurstelling bij gebruik datingapps, 80% vermoedt nepaccounts) (https://radar.avrotros.nl/artikel/hoop-en-teleurstelling-bij-gebruik-datingapps-80-vermoedt-nepaccounts-61449/)
+[Radar], (2021), (Consumentenbond: 'Privacy gebruikers van datingapps niet altijd gewaarborgd') (https://radar.avrotros.nl/artikel/consumentenbond-privacy-gebruikers-van-datingapps-niet-altijd-gewaarborgd-50471/)
 
 # Week 3
 ## Desk research continued
