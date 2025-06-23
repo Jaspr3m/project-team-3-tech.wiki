@@ -243,3 +243,8 @@ Header
 
 <img width="677" alt="Screenshot 2025-06-23 at 03 41 26" src="https://github.com/user-attachments/assets/0128cefc-0e7c-4552-bddc-bac88d18c78d" />
 
+log out pop up
+
+<img width="678" alt="Screenshot 2025-06-23 at 04 15 32" src="https://github.com/user-attachments/assets/44078c4e-dd49-4d5e-b89a-9a87e35db9a4" />
+
+
