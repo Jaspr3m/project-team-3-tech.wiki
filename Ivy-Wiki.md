@@ -224,4 +224,5 @@ Kleuren contrast header.
 
 <img width="748" alt="Screenshot 2025-06-23 at 01 54 19" src="https://github.com/user-attachments/assets/284a9253-04b1-4804-a19c-178f5c0069b4" />
 
+bron: https://webaim.org/resources/contrastchecker/?fcolor=F5F5F5&bcolor=F7A7A8
 
