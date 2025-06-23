@@ -152,7 +152,7 @@ Versie 1:
 
 Versie 2: We verdelen goed de taken en grotendeels de styling door mij gedaan.  
 
-Inspo:
+Inspo: https://ui8.net/sanjoy-roy/products/match-dating-app-ios-ui-kit?rel=timer
 
 <img width="239" alt="Screenshot 2025-06-23 at 14 57 01" src="https://github.com/user-attachments/assets/fa57ed4e-de2e-4355-b1c0-23cef38ead5f" />
 
