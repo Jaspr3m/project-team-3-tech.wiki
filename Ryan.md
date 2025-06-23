@@ -101,3 +101,60 @@ Uit het moodboard heb ik een aantal inzichten opgedaan. Zo viel het mij op dat b
 **Moodboard**
 ![Tech - Frame 13 (1)](https://github.com/user-attachments/assets/33aa655a-3aba-40a5-b2ce-bb0612c0e248)
 
+## Schetsen/wireframes
+
+Dankzij de inzichten uit mijn moodboard weet ik nu dat ik graag een landing page wil maken waarop gebruikers meerdere opties krijgen, zoals het aanmaken van een nieuw account of het inloggen bij een bestaand account. Het doel hiervan is om gebruikers direct een overzichtelijke pagina te bieden, zodat zij beter kunnen oriënteren waar ze zich bevinden en welke mogelijkheden ze hebben. Daarnaast wil ik op de landing page een korte introductietekst toevoegen om gebruikers alvast kennis te laten maken met onze app.
+
+Om dit concreet te maken, heb ik schetsen uitgewerkt voor:
+
+* Een landing page waarop duidelijk alle opties zichtbaar zijn.
+
+* Een aparte login page.
+
+* Een aparte register page.
+
+Door deze pagina's apart en helder op te zetten, zorg ik ervoor dat gebruikers precies weten welke stappen ze kunnen nemen en hoe ze gemakkelijk kunnen navigeren binnen onze app.
+
+**Schetsen/wireframes**
+![Tech - Frame 14 (1)](https://github.com/user-attachments/assets/05d0ac66-7593-4838-997b-b93daa7e09c7)
+
+# Week 5
+
+Deze week heb ik voor mijn definitieve schermen gewerkt aan een gebruikerseisenlijst die aansluit bij mijn specifieke pagina's (landing, login en registratiescherm). Daarnaast heb ik research uitgevoerd naar UX-designprincipes voor login en registratieschermen. Met deze nieuwe inzichten heb ik verbeterde schetsen uitgewerkt.
+
+Mijn activiteiten van deze week waren:
+
+* Opstellen van duidelijke gebruikereisen
+
+* Maken van nieuwe schetsen gebaseerd op UX-onderzoek
+
+* Starten met het coderen van mijn schermen
+
+* Feedbackgesprek
+
+## Gebruikerseisen
+
+De gebruikerseisen zijn opgesteld op basis van een analyse van bestaande inlogpagina’s. Ik heb onderzocht welke functies vaak terugkomen en als standaard worden beschouwd binnen dergelijke schermen, en welke daarvan relevant zijn voor mijn eigen ontwerp. Daarnaast heb ik ook feedback verzameld door mensen in mijn omgeving te vragen welke functies zij belangrijk vinden op een login- of registratiescherm.
+
+Op basis van deze inzichten heb ik vervolgens nieuwe schetsen gemaakt die beter aansluiten bij de verwachtingen en behoeften van de gebruikers.
+
+<html>
+<body>
+<!--StartFragment-->
+Gebruikersbelangen | Toelichting
+-- | --
+Registratieformulier/ pagina | Een aparte pagina/ sectie waar duidelijka aan de gebruiker laat zien welke stappen ze moeten ondernemen om een account te regristreren
+Inlogformulier/ pagina | een apparte pagina/ sectie waar duidelijk aan de gebruiker laat zien waar ze moeten inloggen
+E-mail en wachtwoord validatie | Inline feedback bij onjuist formaat, complexiteitseisen
+Foutmeldingen & feedback | Duidelijke, contextuele meldingen bij fouten
+Social login (optioneel) | Google/Facebook/Apple via OAuth
+Post-login doorverwijzing | Dashboard of welkomspagina tonen
+Wachtwoord kunnen zien | Het unhided/ hiden van intypen van wachtwoor
+Informatie willen behouden | Niet opnieuw alle velden hoeven in te vullen na mislukte regristratie
+Wachtwoord vergeten | Wanneer de gebruiker zijn/ haar wachtwoord vergeten is dat ze het kan resetten
+
+<!--EndFragment-->
+</body>
+</html>
+
+
