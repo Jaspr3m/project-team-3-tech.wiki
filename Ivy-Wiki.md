@@ -279,8 +279,10 @@ Het duurde echt lang om de homegpage te laden. Vandaar had ik de homepage foto a
 
 <img width="1133" alt="Screenshot 2025-06-23 at 16 50 57" src="https://github.com/user-attachments/assets/1d9b0d38-c813-4c06-8084-553c9e22e988" />
 
-/login
 
 <img width="1440" alt="Screenshot 2025-06-23 at 18 01 14" src="https://github.com/user-attachments/assets/0dfd2624-d9d9-4089-abb7-5f9e74f53ed3" />
+
+/login
+
 
 <img width="1133" alt="Screenshot 2025-06-23 at 16 51 12" src="https://github.com/user-attachments/assets/98470cde-8448-4be4-9954-561f5d0e96f9" />
