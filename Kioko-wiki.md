@@ -15,7 +15,8 @@ week 3
 
 ### me-fi schermen
 
-<img width="853" alt="Screenshot 2025-06-13 at 10 32 56 PM" src="https://github.com/user-attachments/assets/13103bf3-36dc-4c7b-a019-39041b6fdd82" />
+<img width="927" alt="Screenshot 2025-06-13 at 10 42 24 AM" src="https://github.com/user-attachments/assets/b1552a4f-4554-4454-bbe8-bcacf277563e" />
+
 
 *(samen met laurens en jasprem, te vinden op figma)*
 
@@ -42,6 +43,14 @@ ik had een ‘meer filters’ knop aan het einde van de rij met meets toegevoegd
 
 Jasprem heeft de homepagina overgenomen omdat dat ook bij zijn onderdeel hoort, en ik ben met de filterpagina begonnen. ik ben begonnen met het maken van filters voor de datum, locatie en categorie, en deze te testen op de meets die door jasprem’s create meet pagina aan te maken zijn. ik dacht ook dat dit de grootste filters zouden worken, en ze waren al beschikbaar op de meets, dus leek het me verstandig om hiermee te beginnen en te zorgen dat het werkt voordat ik verder ging met de styling of met meer filters
 
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Sending_forms_through_JavaScript
+*(hulp bij het opzetten van de eerste filters, zowel in mijn ejs (html) als js)*
+https://www.w3schools.com/tags/att_input_type_date.asp
+*(input type date voor de filters)*
+https://www.w3schools.com/tags/tag_select.asp
+*(select dropdown voor de filters)*
+https://www.mongodb.com/docs/manual/tutorial/query-documents/
+
 ## week 6:
 <img width="250" alt="Screenshot 2025-06-13 at 10 47 17 AM" src="https://github.com/user-attachments/assets/5f21423a-8616-4384-ad5c-87e3b340588c" />
 *(clear filters)*
@@ -51,7 +60,10 @@ Jasprem heeft de homepagina overgenomen omdat dat ook bij zijn onderdeel hoort, 
 *(de nieuwe filters)*
 
 
-ik heb deze week de clear filters button toegevoegd, zodat gebruikers gemakkelijk de filters kunnen verwijderen en/of veranderen. de apply filters button heeft de kleur van ons stijlblad gekregen, en de clear all button is roze, wat meer lijkt op rood, en daarom door gebruikers ook makkelijker geassocieerd word met ‘verwijderen’. ook zijn er een aantal nieuwe filters bijgekomen, omdat de meets nu meer data hebben: duration (lengte van de meet), minimum en maximum aantal mensen, en de datum heeft nu ook een start en een end date. de filters zijn nu ook collapsable, zodat de gebruiker met meer rust door de meets kan scrollen
+ik heb deze week de clear filters button toegevoegd, zodat gebruikers gemakkelijk de filters kunnen verwijderen en/of veranderen. de apply filters button heeft de kleur van ons stijlblad gekregen, en de clear all button is roze, wat meer lijkt op rood, en daarom door gebruikers hopelijkook makkelijker geassocieerd word met ‘verwijderen’. ook zijn er een aantal nieuwe filters bijgekomen, omdat de meets nu meer data hebben: duration (lengte van de meet), minimum en maximum aantal mensen, en de datum heeft nu ook een start en een end date. de filters zijn nu ook collapsable, zodat de gebruiker met meer rust door de meets kan scrollen
+
+https://www.mongodb.com/docs/manual/reference/operator/query/regex/
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions
 
 ## week 7:
 
@@ -62,6 +74,10 @@ Naast verder werken aan de filters om alles werkend te krijgen en aan te passen 
 ## week 8:
 
 Deze week heb ik aan de zoekbalk gewerkt zodat deze ook echt werkt en gebruikers zo ook meets kunnen vinden, en ben begonnen met het stylen van de filterpagina
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search
+*(bron bij het maken van de zoekbalk)*
+https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
 
 ## week 9:
 <img width="500" alt="Screenshot 2025-06-20 at 4 16 02 PM" src="https://github.com/user-attachments/assets/98845562-86d9-450a-8a4b-406fc1f1b28f" />
