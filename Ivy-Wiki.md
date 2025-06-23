@@ -126,7 +126,7 @@ bron: https://www.mongodb.com/docs/manual/tutorial/insert-documents/
 # Week 5
 ## Multer / Bestand (Foto's) uploaden
 
-In deze fase implementeerde ik de mogelijkheid om profielfoto’s te uploaden via Multer. Ik stelde de opslaglocatie en bestandsnaamconfiguratie in zodat uploads in een aparte map met unieke namen worden opgeslagen. Ik beperkte de bestandsgrootte tot 2 MB en filterde zodat alleen afbeeldingen geaccepteerd worden. Deze keuzes zorgen voor veiligheid en gebruiksgemak.
+In deze fase implementeerde ik de mogelijkheid om profielfoto’s te uploaden via Multer. Ik stelde de opslaglocatie en bestandsnaamconfiguratie in zodat uploads in een aparte map met unieke namen worden opgeslagen. Ik beperkte de bestandsgrootte tot 5 MB en filterde zodat alleen afbeeldingen geaccepteerd worden. Deze keuzes zorgen voor veiligheid en gebruiksgemak.
 
 <img width="727" alt="Screenshot 2025-06-19 at 12 27 15" src="https://github.com/user-attachments/assets/c489a9a3-21f1-426d-a5cb-8a005c4722a2" />
 
