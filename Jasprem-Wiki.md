@@ -53,31 +53,31 @@ Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hiel
 👉 Screenshot: Figma wireframes of schetsen.
 
 # Week 5
-## Start lo-fi 
+## Connect db en begin eerste pagina
 Ik zette de eerste lo-fi designs op en begon tegelijkertijd met het testen van de backend in Express.js. De eerste routes stonden en ik kon al data ophalen via een eenvoudige API. Dit hebben we gebruikt ook als de basis van ons project, doordat het al een werkende connectie had met de database.
 ## Testing backend
 
 # Week 6
-## Me-fi
+## Create meet
 Ik werkte aan het me-fi prototype in Figma: iets meer visuele aankleding, consistente componenten en kleuren. Aan de technische kant: gebruikersauthenticatie opgezet in Express en begonnen met het bouwen van de front-end.
 👉 Screenshot: Figma ME-FI scherm + registratie/login pagina in HTML/CSS.
 
 # Week 7
-## Begin vormgeving front-end
+## Manage meet
 Deze week stond in het teken van het uitwerken van het hi-fi ontwerp. De look & feel kwam nu echt tot leven. Tegelijkertijd heb ik front-end functionaliteiten verder uitgebreid en de connectie met de Express-routes verbeterd.
 👉 Screenshot: Figma HI-FI mockup + front-end code snippet.
 
 # Week 8
-## Matching function complete
+## Setup-profile
 Belangrijke mijlpaal: ik heb de matching functionaliteit gebouwd in Express.js. Gebruikers worden automatisch gekoppeld op basis van Preferred Gender, Vibe en als ze binnen de Age Range bevonden. Ik heb tests uitgevoerd met dummydata en dit gedeeld met het team voor feedback.
 👉 Screenshot: Matching logica in je JS code + testoutput of match-resultaat op de site.
 
 # Week 9
-## Styling andere plekken
+## Edit meet
 Validatie toegevoegd aan formulieren (login/registratie). Daarnaast werkte ik aan gebruikersprofielen en match-overzichten. De site werd ook responsief gemaakt voor mobiel.
 👉 Screenshot: Formulier met foutmelding, responsive weergave op mobiel en desktop.
 
 # Week 10
-## 
+## Kleine aanpassingen
 Kleine verbeteringen gemaakt en bugs opgelost.
 👉 Screenshot: Feedbacknotities van tests + aangepaste onderdelen van site.
