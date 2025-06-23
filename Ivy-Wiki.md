@@ -264,6 +264,12 @@ log out pop up
 
 <img width="1133" alt="Screenshot 2025-06-23 at 16 49 45" src="https://github.com/user-attachments/assets/423a97b2-0f07-4c9e-9cb8-a27cddc39801" />
 
+<img width="1004" alt="Screenshot 2025-06-23 at 18 03 34" src="https://github.com/user-attachments/assets/ffd8d196-e8ac-45cb-b4e6-6c26f7874615" />
+
+Het duurde echt lang om de homegpage te laden. Vandaar had ik de homepage foto achtergrond ge compress naar jpeg en 108KB. ipv 710KB
+
+
+
 /profile:id
 
 <img width="1440" alt="Screenshot 2025-06-23 at 17 56 35" src="https://github.com/user-attachments/assets/5a6d2ec7-e3c0-44c0-bab1-ff5f3a765d86" />
