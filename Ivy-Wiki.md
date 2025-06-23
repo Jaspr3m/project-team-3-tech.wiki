@@ -258,3 +258,20 @@ log out pop up
 <img width="678" alt="Screenshot 2025-06-23 at 04 15 32" src="https://github.com/user-attachments/assets/44078c4e-dd49-4d5e-b89a-9a87e35db9a4" />
 
 
+## Performance 
+
+/home
+
+<img width="1133" alt="Screenshot 2025-06-23 at 16 49 45" src="https://github.com/user-attachments/assets/423a97b2-0f07-4c9e-9cb8-a27cddc39801" />
+
+/profile:id
+
+<img width="1133" alt="Screenshot 2025-06-23 at 16 50 31" src="https://github.com/user-attachments/assets/6f1e4dbd-8592-4ab8-8534-971bc6272712" />
+
+/loginHome
+
+<img width="1133" alt="Screenshot 2025-06-23 at 16 50 57" src="https://github.com/user-attachments/assets/1d9b0d38-c813-4c06-8084-553c9e22e988" />
+
+/login
+
+<img width="1133" alt="Screenshot 2025-06-23 at 16 51 12" src="https://github.com/user-attachments/assets/98470cde-8448-4be4-9954-561f5d0e96f9" />
