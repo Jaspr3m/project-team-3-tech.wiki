@@ -150,7 +150,11 @@ Versie 1:
 
 <img width="547" alt="Screenshot 2025-06-20 at 02 43 27" src="https://github.com/user-attachments/assets/e888e85e-e37e-4814-b2a7-b49542b7e41b" />
 
-Versie 2: We verdelen goed de taken en grotendeels de styling door 1 iemand gedaan.  
+Versie 2: We verdelen goed de taken en grotendeels de styling door mij gedaan.  
+
+Inspo:
+
+<img width="239" alt="Screenshot 2025-06-23 at 14 57 01" src="https://github.com/user-attachments/assets/fa57ed4e-de2e-4355-b1c0-23cef38ead5f" />
 
 <img width="407" alt="Screenshot 2025-06-22 at 23 11 47" src="https://github.com/user-attachments/assets/f9231ef5-4636-466b-aa62-89bf669d468a" />
 <img width="407" alt="Screenshot 2025-06-22 at 23 14 40" src="https://github.com/user-attachments/assets/3bdc29a6-0282-4874-892a-dd62e70f9552" />
@@ -158,7 +162,9 @@ Versie 2: We verdelen goed de taken en grotendeels de styling door 1 iemand geda
 
 
 ## Navbar hightlighten (.active) 
+
 bron: https://www.youtube.com/watch?v=mP2LnkOqLHk 
+
 <img width="407" alt="Screenshot 2025-06-22 at 23 15 19" src="https://github.com/user-attachments/assets/f9056664-3b41-44fc-ab2c-a7a1b26ac633" />
 
 ## Foto's in onze app
@@ -191,11 +197,6 @@ En omdat we de veel merge conflicts aan het begin moesten resolven en niet goed 
 
 # Week 8
 ## Matching, pop ups, styling
-
-Inspo:
-
-<img width="239" alt="Screenshot 2025-06-23 at 14 57 01" src="https://github.com/user-attachments/assets/fa57ed4e-de2e-4355-b1c0-23cef38ead5f" />
-
 
 In week 8 wilden we eigenlijk meldingen maken voor vriendschapsverzoeken, joined meets en nieuwe meetings die gemaakt werden. Helaas hadden we er niet genoeg tijd voor en doordat Laurens location wilde doen en vaak niet aanwezig was hebben we ook niet zo veel tijd voor. 
 
