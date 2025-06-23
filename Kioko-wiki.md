@@ -83,5 +83,6 @@ https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
 <img width="500" alt="Screenshot 2025-06-20 at 4 16 02 PM" src="https://github.com/user-attachments/assets/98845562-86d9-450a-8a4b-406fc1f1b28f" />
 <img width="200" alt="Screenshot 2025-06-20 at 4 16 29 PM" src="https://github.com/user-attachments/assets/75939708-c3b5-42d8-b2ee-6aa33af3816e" />
 <img width="500" alt="Screenshot 2025-06-20 at 4 18 37 PM" src="https://github.com/user-attachments/assets/70f58d2d-c461-40f2-8933-dde5f164091a" />
+<img width="1189" alt="Screenshot 2025-06-20 at 4 19 34 PM" src="https://github.com/user-attachments/assets/e4554c29-bdef-434a-a29f-12d43ed1e633" />
 
 dit was de laatste week van het project, en ik heb deze week vooral de puntjes op de i gezet (zorgen dat alle filters werken en overeen komen met wat voor data er in de meets staat) en aan de styling voor de filter pagina gewerkt. ook heb ik een hero en een carousel aan de homepagina toegevoegd. op de homepage staat minder info dan we hadden gehoopt, omdat we gedurende dit project wat ideeën hebben moeten schrappen, en tijdens de feedback sessie werd gezegd dat onze homepagina er leeg uitzag
