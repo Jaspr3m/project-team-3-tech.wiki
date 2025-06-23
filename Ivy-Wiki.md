@@ -142,6 +142,9 @@ Deze visuele elementen helpen de app te onderscheiden en versterken de merkident
 
 Daarnaast kreeg ik feedback van docenten. Zij wezen op inconsistenties in kleurgebruik en stijl in ons app, het ontbreken van een duidelijke highlight in de navigatie, en problemen met de placeholder tekst in de zoekbalk. Deze feedback heb ik verwerkt door de styling te overnemen (LoginHome, Login, Homepage: navbar desktop, navbar mobile, profile page. Ook om de stijlgids ontwerp te versterken. 
 Versie 1:
+
+<img width="665" alt="Screenshot 2025-06-23 at 16 47 40" src="https://github.com/user-attachments/assets/1fb39876-c584-49fc-9772-772a433c2b37" />
+
 <img width="562" alt="Screenshot 2025-06-20 at 02 42 27" src="https://github.com/user-attachments/assets/03fa98a1-6553-4267-b8e5-3758d24f11ad" />
 <img width="604" alt="Screenshot 2025-06-20 at 02 43 03" src="https://github.com/user-attachments/assets/f24ae79f-9637-4dfc-bda0-043d3f6a4d9f" />
 
