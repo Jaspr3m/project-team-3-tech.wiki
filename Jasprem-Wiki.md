@@ -45,12 +45,10 @@ Mijn matching website moet een plek zijn waar mensen zich gerespecteerd en veili
 # Week 3
 ## Desk research continued
 Ik verdiepte me verder in bestaande platforms en heb een aantal best practices verzameld. Dit hielp me om een duidelijker beeld te krijgen van welke interactiepatronen en visuele elementen gebruikers gewend zijn.
-👉 Screenshot: Moodboard of verzameling van platformvoorbeelden die je hebt geanalyseerd.
 
 # Week 4
 ## Start wireframes 
 Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hield het nog basic — vooral gericht op structuur en logica van de flow. In overleg met collega’s heb ik een aantal iteraties gedaan.
-👉 Screenshot: Figma wireframes of schetsen.
 
 # Week 5
 ## Backend test + create-meet start
