@@ -47,32 +47,38 @@ Mijn matching website moet een plek zijn waar mensen zich gerespecteerd en veili
 Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hield het nog basic — vooral gericht op structuur en logica van de flow. In overleg met collega’s heb ik een aantal iteraties gedaan.
 
 # Week 5
-## Backend test + create-meet start
+## Backend test + create-meet 
 In Week 5 heb ik me gericht op het testen van de back-end. Ik heb een uitgebreide test opgezet waarbij ik gebruik maakte van een bestaande collectie in de database. Deze test was specifiek ontworpen om de gebruikersgegevens naar voren te halen, wat de fundering werd voor de homepage van de website.
 ![image](https://github.com/user-attachments/assets/c912db8b-5e81-48f7-a19d-c91e82e17d00)
 
-
 Daarnaast heb ik in deze week de connectie met de database tot stand gebracht. Dit was een cruciale stap om gegevens persistent op te slaan en op te halen. Na het opzetten van de databaseconnectie ben ik direct begonnen met de ontwikkeling van de eerste belangrijke pagina: create-meet.
 ![image](https://github.com/user-attachments/assets/a7a3d600-78e6-48ee-94e7-129692a841b2)
+![image](https://github.com/user-attachments/assets/9c1c2439-137d-48bf-b780-dc64a648c903)
 
 
 # Week 6
-## Create meet
+## Meet-overview
 Gedurende Week 6 heb ik intensief gewerkt aan de create-meet functionaliteit. Ik heb ervoor gezorgd dat gebruikers succesvol een nieuwe "meet" konden aanmaken via een intuïtieve interface. Zodra een meet werd aangemaakt, werd deze opgeslagen in de database en direct weergegeven op de homepage. Dit betekende dat nieuwe meetings meteen zichtbaar waren voor andere gebruikers, wat essentieel was voor de functionaliteit van de matchingwebsite.
-![image](https://github.com/user-attachments/assets/9c1c2439-137d-48bf-b780-dc64a648c903)
+![image](https://github.com/user-attachments/assets/0ea761bf-f6c6-49ec-a0a6-84805d633d20)
 
 
 # Week 7
 ## Manage meet
 In Week 7 heb ik de manage-meet functionaliteit geïmplementeerd. Deze functie stelde gebruikers in staat om een overzicht te krijgen van alle meetings die zij zelf hadden aangemaakt, evenals de meetings waarbij ze zich hadden aangesloten. Dit zorgde voor een duidelijk en gepersonaliseerd overzicht. Bovendien heb ik ervoor gezorgd dat gebruikers een gedetailleerd overzicht van een specifieke meet konden bekijken, met alle relevante informatie.
+![image](https://github.com/user-attachments/assets/e7e616aa-2ef6-4645-820c-608140941afa)
+
 
 # Week 8
 ## Setup-profile
 Tijdens Week 8 heb ik de gebruikerservaring (UX) van de website significant verbeterd door de introductie van een setup-profile pagina. Na het registreren en klikken op "Create account" op de registratiepagina, werden gebruikers nu doorverwezen naar deze setup-pagina. Hier konden zij hun profiel verder aanvullen met persoonlijke gegevens, wat zorgde voor een completer en relevanter gebruikersprofiel.
+![image](https://github.com/user-attachments/assets/aeeeea3f-192a-4732-9108-3116f23f9fe0)
+
 
 # Week 9
 ## Edit meet
 In Week 9 heb ik me gericht op de edit-meet functionaliteit van het project. Ik heb het mogelijk gemaakt dat de beheerder van een meet de gegevens van de betreffende meet kon aanpassen en bewerken. Dit gaf de organisatoren van meetings de flexibiliteit om hun evenementen up-to-date te houden en aan te passen indien nodig.
+![image](https://github.com/user-attachments/assets/73c42d44-3f93-4242-a1fa-21a4cae032c3)
+
 
 # Week 10
 ## Kleine aanpassingen
