@@ -53,31 +53,27 @@ Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hiel
 👉 Screenshot: Figma wireframes of schetsen.
 
 # Week 5
-## Connect db en begin eerste pagina
-Ik zette de eerste lo-fi designs op en begon tegelijkertijd met het testen van de backend in Express.js. De eerste routes stonden en ik kon al data ophalen via een eenvoudige API. Dit hebben we gebruikt ook als de basis van ons project, doordat het al een werkende connectie had met de database.
-## Testing backend
+## Backend test + create-meet start
+In Week 5 heb ik me gericht op het testen van de back-end. Ik heb een uitgebreide test opgezet waarbij ik gebruik maakte van een bestaande collectie in de database. Deze test was specifiek ontworpen om de gebruikersgegevens naar voren te halen, wat de fundering werd voor de homepage van de website.
+
+Daarnaast heb ik in deze week de connectie met de database tot stand gebracht. Dit was een cruciale stap om gegevens persistent op te slaan en op te halen. Na het opzetten van de databaseconnectie ben ik direct begonnen met de ontwikkeling van de eerste belangrijke pagina: create-meet.
 
 # Week 6
 ## Create meet
-Ik werkte aan het me-fi prototype in Figma: iets meer visuele aankleding, consistente componenten en kleuren. Aan de technische kant: gebruikersauthenticatie opgezet in Express en begonnen met het bouwen van de front-end.
-👉 Screenshot: Figma ME-FI scherm + registratie/login pagina in HTML/CSS.
+Gedurende Week 6 heb ik intensief gewerkt aan de create-meet functionaliteit. Ik heb ervoor gezorgd dat gebruikers succesvol een nieuwe "meet" konden aanmaken via een intuïtieve interface. Zodra een meet werd aangemaakt, werd deze opgeslagen in de database en direct weergegeven op de homepage. Dit betekende dat nieuwe meetings meteen zichtbaar waren voor andere gebruikers, wat essentieel was voor de functionaliteit van de matchingwebsite.
 
 # Week 7
 ## Manage meet
-Deze week stond in het teken van het uitwerken van het hi-fi ontwerp. De look & feel kwam nu echt tot leven. Tegelijkertijd heb ik front-end functionaliteiten verder uitgebreid en de connectie met de Express-routes verbeterd.
-👉 Screenshot: Figma HI-FI mockup + front-end code snippet.
+In Week 7 heb ik de manage-meet functionaliteit geïmplementeerd. Deze functie stelde gebruikers in staat om een overzicht te krijgen van alle meetings die zij zelf hadden aangemaakt, evenals de meetings waarbij ze zich hadden aangesloten. Dit zorgde voor een duidelijk en gepersonaliseerd overzicht. Bovendien heb ik ervoor gezorgd dat gebruikers een gedetailleerd overzicht van een specifieke meet konden bekijken, met alle relevante informatie.
 
 # Week 8
 ## Setup-profile
-Belangrijke mijlpaal: ik heb de matching functionaliteit gebouwd in Express.js. Gebruikers worden automatisch gekoppeld op basis van Preferred Gender, Vibe en als ze binnen de Age Range bevonden. Ik heb tests uitgevoerd met dummydata en dit gedeeld met het team voor feedback.
-👉 Screenshot: Matching logica in je JS code + testoutput of match-resultaat op de site.
+Tijdens Week 8 heb ik de gebruikerservaring (UX) van de website significant verbeterd door de introductie van een setup-profile pagina. Na het registreren en klikken op "Create account" op de registratiepagina, werden gebruikers nu doorverwezen naar deze setup-pagina. Hier konden zij hun profiel verder aanvullen met persoonlijke gegevens, wat zorgde voor een completer en relevanter gebruikersprofiel.
 
 # Week 9
 ## Edit meet
-Validatie toegevoegd aan formulieren (login/registratie). Daarnaast werkte ik aan gebruikersprofielen en match-overzichten. De site werd ook responsief gemaakt voor mobiel.
-👉 Screenshot: Formulier met foutmelding, responsive weergave op mobiel en desktop.
+In Week 9 heb ik me gericht op de edit-meet functionaliteit van het project. Ik heb het mogelijk gemaakt dat de beheerder van een meet de gegevens van de betreffende meet kon aanpassen en bewerken. Dit gaf de organisatoren van meetings de flexibiliteit om hun evenementen up-to-date te houden en aan te passen indien nodig.
 
 # Week 10
 ## Kleine aanpassingen
-Kleine verbeteringen gemaakt en bugs opgelost.
-👉 Screenshot: Feedbacknotities van tests + aangepaste onderdelen van site.
+Aan het einde heb ik samen met mijn team kleine veranderingen gemaakt om de website verder te kunnen polijsten.
