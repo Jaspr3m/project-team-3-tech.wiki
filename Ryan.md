@@ -44,6 +44,8 @@ Op het Miro-bord hebben we gezamenlijk een feature list opgesteld.
 Voor het maken van deze feature list hebben we gekeken naar vergelijkbare dating, ontmoetings en reisapps om inspiratie op te doen voor de indeling en functionaliteiten van ons website.
 
 Onze feature list is gebaseerd op bestaande functionaliteiten van vergelijkbare apps, maar aangepast naar ons concept. Het hoofddoel van deze features is om gebruikers de best mogelijke ervaring te bieden wanneer ze onze app gebruiken.
+
+**Features list**
 ![Tech - v1 Features lijst (1)](https://github.com/user-attachments/assets/2bb7b31b-346c-410c-aa34-16500a0a8afb)
 
 
