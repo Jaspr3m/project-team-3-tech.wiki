@@ -191,6 +191,12 @@ En omdat we de veel merge conflicts aan het begin moesten resolven en niet goed 
 
 # Week 8
 ## Matching, pop ups, styling
+
+Inspo:
+
+<img width="239" alt="Screenshot 2025-06-23 at 14 57 01" src="https://github.com/user-attachments/assets/fa57ed4e-de2e-4355-b1c0-23cef38ead5f" />
+
+
 In week 8 wilden we eigenlijk meldingen maken voor vriendschapsverzoeken, joined meets en nieuwe meetings die gemaakt werden. Helaas hadden we er niet genoeg tijd voor en doordat Laurens location wilde doen en vaak niet aanwezig was hebben we ook niet zo veel tijd voor. 
 
 Maakte Jasprem een nieuwe functie op de meet-overview pagina, die heet “Who could you match with?”. Hiermee kunnen gebruikers zien wie er goed bij een meeting past. Dit maakt het makkelijker om nieuwe mensen te ontmoeten en connecties te leggen.
