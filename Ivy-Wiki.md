@@ -226,3 +226,105 @@ Kleuren contrast header.
 
 bron: https://webaim.org/resources/contrastchecker/?fcolor=F5F5F5&bcolor=F7A7A8
 
+backend code: 
+
+`// Multer storage configuration
+const storage = multer.diskStorage({
+  destination: (req, file, cb) => {
+    cb(null, path.join(__dirname, "uploads"));
+  },
+  filename: (req, file, cb) => {
+    cb(null, Date.now() + path.extname(file.originalname));
+  },
+});
+
+const upload = multer({
+  storage,
+  limits: { fileSize: 2 * 1024 * 1024 }, // 2 MB
+  fileFilter: (_, file, cb) =>
+    file.mimetype.startsWith("image/")
+      ? cb(null, true)
+      : cb(new Error("Only image files are allowed")),
+});
+
+// View profile (add ?edit=true to edit)
+app.get("/profile/:id", async (req, res) => {
+  try {
+    const profile = await db
+      .collection(process.env.USER_COLLECTION)
+      .findOne({ _id: new ObjectId(req.params.id) });
+    if (!profile) {
+      return res.status(404).send("Profile not found");
+    }
+    let user = null;
+    if (req.session.userId) {
+      user = await db
+        .collection(process.env.USER_COLLECTION)
+        .findOne({ _id: new ObjectId(req.session.userId) });
+    }
+    res.render("profile", {
+      profile,
+      editing: req.query.edit === "true",
+      userId: req.session.userId,
+      user,
+      activePage: "profile",
+    });
+  } catch (error) {
+    console.error("Error loading profile:", error);
+    res.status(500).send("Error loading profile");
+  }
+});
+
+
+
+// Handle profile update & photo upload
+app.post("/profile/:id", upload.single("photo"), async (req, res) => {
+  try {
+    const id = req.params.id;
+    const tags = (req.body.tags || "")
+      .split(",")
+      .map((t) => t.trim())
+      .filter(Boolean);
+    // Add support for vibe, preferredGender, and age range
+    const updateData = {
+      name: req.body.name,
+      bio: req.body.bio,
+      tags,
+      vibe: req.body.vibe,
+      preferredGender: req.body.preferredGender,
+      location: req.body.location,
+      ageMin: req.body.ageMin ? parseInt(req.body.ageMin, 10) : undefined,
+      ageMax: req.body.ageMax ? parseInt(req.body.ageMax, 10) : undefined,
+    };
+    if (req.file) {
+      updateData.photoUrl = "/uploads/" + req.file.filename;
+    }
+    // Remove undefined fields
+    Object.keys(updateData).forEach(
+      (key) => updateData[key] === undefined && delete updateData[key]
+    );
+    await db
+      .collection(process.env.USER_COLLECTION)
+      .updateOne({ _id: new ObjectId(id) }, { $set: updateData });
+    res.redirect("/profile/" + id);
+  } catch (error) {
+    console.error("Error updating profile:", error);
+    res.status(500).send("Error updating profile");
+  }
+});
+
+// (Optional) Test endpoint to create a profile
+app.get("/create-test-profile", async (req, res) => {
+  const testUser = {
+    name: "Test User",
+    location: "Amsterdam",
+    tags: ["Test", "Demo"],
+    languages: ["Dutch", "English"],
+    bio: "This is a test profile",
+  };
+  const result = await db
+    .collection(process.env.USER_COLLECTION)
+    .insertOne(testUser);
+  res.send(`Test profile created with ID: ${result.insertedId}`);
+});`
+
