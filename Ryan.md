@@ -50,4 +50,8 @@ Onze feature list is gebaseerd op bestaande functionaliteiten van vergelijkbare 
 
 ## Requirement list
 
+Onze requirement list is gebaseerd op de eerder opgestelde feature list en de analyse van vergelijkbare apps. We hebben onderzocht welke eisen en voorwaarden relevant zijn voor ons eigen product. Vervolgens hebben we deze requirements gefilterd en geprioriteerd met behulp van de MoSCoW-methode.
+
+**Requirement list**
+<img width="944" alt="Screenshot 2025-05-16 at 12 15 00 (1)" src="https://github.com/user-attachments/assets/866c6594-2236-4238-b281-0ce79cc77a9a" />
 
