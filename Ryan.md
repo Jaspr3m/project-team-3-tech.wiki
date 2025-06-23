@@ -1,4 +1,4 @@
-#Intro
+# Intro
 
 Om alles makkelijk met de team bij te houden hebben we samen een figma bord en een miro bord aangemaakt. 
 Miro
