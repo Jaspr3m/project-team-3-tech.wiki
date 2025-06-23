@@ -37,7 +37,7 @@ op basis hiervan heb ik de volgende job stories opgesteld:
 
 * Als gebruiker wil ik een chatfunctie tot mijn beschikking hebben, zodat ik iemand eerst digitaal kan leren kennen voordat ik ervoor kies om hem of haar daadwerkelijk te ontmoeten.
 
-# Feature List
+## Feature List
 
 Op het Miro-bord hebben we gezamenlijk een feature list opgesteld.
 
@@ -47,5 +47,7 @@ Onze feature list is gebaseerd op bestaande functionaliteiten van vergelijkbare 
 
 **Features list**
 ![Tech - v1 Features lijst (1)](https://github.com/user-attachments/assets/2bb7b31b-346c-410c-aa34-16500a0a8afb)
+
+## Requirement list
 
 
