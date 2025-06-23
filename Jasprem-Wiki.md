@@ -1,4 +1,4 @@
-# Week 2
+# Week 2 & 3
 ## Desk research
 Als ik kijk naar de huidige stand van zaken op het gebied van matching websites en dating apps, merk ik dat gebruikers enerzijds hoopvol zijn over de mogelijkheden, maar anderzijds ook te kampen hebben met aanzienlijke frustraties. Ik heb online diverse bronnen geraadpleegd om een duidelijk beeld te krijgen van wat er speelt.
 
@@ -41,10 +41,6 @@ Mijn matching website moet een plek zijn waar mensen zich gerespecteerd en veili
 * [Radar], (2021), (Consumentenbond: 'Privacy gebruikers van datingapps niet altijd gewaarborgd') (https://radar.avrotros.nl/artikel/consumentenbond-privacy-gebruikers-van-datingapps-niet-altijd-gewaarborgd-50471/)
 
 ***
-
-# Week 3
-## Desk research continued
-Ik verdiepte me verder in bestaande platforms en heb een aantal best practices verzameld. Dit hielp me om een duidelijker beeld te krijgen van welke interactiepatronen en visuele elementen gebruikers gewend zijn.
 
 # Week 4
 ## Start wireframes 
