@@ -49,12 +49,18 @@ Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hiel
 # Week 5
 ## Backend test + create-meet start
 In Week 5 heb ik me gericht op het testen van de back-end. Ik heb een uitgebreide test opgezet waarbij ik gebruik maakte van een bestaande collectie in de database. Deze test was specifiek ontworpen om de gebruikersgegevens naar voren te halen, wat de fundering werd voor de homepage van de website.
+![image](https://github.com/user-attachments/assets/c912db8b-5e81-48f7-a19d-c91e82e17d00)
+
 
 Daarnaast heb ik in deze week de connectie met de database tot stand gebracht. Dit was een cruciale stap om gegevens persistent op te slaan en op te halen. Na het opzetten van de databaseconnectie ben ik direct begonnen met de ontwikkeling van de eerste belangrijke pagina: create-meet.
+![image](https://github.com/user-attachments/assets/a7a3d600-78e6-48ee-94e7-129692a841b2)
+
 
 # Week 6
 ## Create meet
 Gedurende Week 6 heb ik intensief gewerkt aan de create-meet functionaliteit. Ik heb ervoor gezorgd dat gebruikers succesvol een nieuwe "meet" konden aanmaken via een intuïtieve interface. Zodra een meet werd aangemaakt, werd deze opgeslagen in de database en direct weergegeven op de homepage. Dit betekende dat nieuwe meetings meteen zichtbaar waren voor andere gebruikers, wat essentieel was voor de functionaliteit van de matchingwebsite.
+![image](https://github.com/user-attachments/assets/9c1c2439-137d-48bf-b780-dc64a648c903)
+
 
 # Week 7
 ## Manage meet
