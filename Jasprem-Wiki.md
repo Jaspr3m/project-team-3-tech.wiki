@@ -1,7 +1,6 @@
 # Week 1
 ## Kennismaking en desk research
 De eerste week begon met een warme kennismaking met het team. We kregen uitleg over het project en wat er van ons werd verwacht. Ik begon met deskresearch: hoe werken andere matchingwebsites? Welke functies zijn cruciaal voor gebruikers?
-👉 Screenshot: Foto van teammeeting (indien mogelijk) of een Notion/document met je deskresearch.
 
 # Week 2
 ## Desk research continued
@@ -15,9 +14,8 @@ Met de inzichten uit de research ben ik gestart met wireframes in Figma. Ik hiel
 
 # Week 4
 ## Start lo-fi 
-Ik zette de eerste lo-fi designs op en begon tegelijkertijd met het testen van de backend in Express.js. De eerste routes stonden en ik kon al data ophalen via een eenvoudige API.
+Ik zette de eerste lo-fi designs op en begon tegelijkertijd met het testen van de backend in Express.js. De eerste routes stonden en ik kon al data ophalen via een eenvoudige API. Dit hebben we gebruikt ook als de basis van ons project, doordat het al een werkende connectie had met de database.
 ## Testing backend
-👉 Screenshot: Lo-fi Figma designs + stukje backend code (bv. route in Express).
 
 # Week 5
 ## Me-fi
@@ -25,13 +23,13 @@ Ik werkte aan het me-fi prototype in Figma: iets meer visuele aankleding, consis
 👉 Screenshot: Figma ME-FI scherm + registratie/login pagina in HTML/CSS.
 
 # Week 6
-## Start hi-fi
+## Begin vormgeving front-end
 Deze week stond in het teken van het uitwerken van het hi-fi ontwerp. De look & feel kwam nu echt tot leven. Tegelijkertijd heb ik front-end functionaliteiten verder uitgebreid en de connectie met de Express-routes verbeterd.
 👉 Screenshot: Figma HI-FI mockup + front-end code snippet.
 
 # Week 7
 ## Matching function complete
-Belangrijke mijlpaal: ik heb de matching functionaliteit gebouwd in Express.js. Gebruikers worden automatisch gekoppeld op basis van voorkeuren. Ik heb tests uitgevoerd met dummydata en dit gedeeld met het team voor feedback.
+Belangrijke mijlpaal: ik heb de matching functionaliteit gebouwd in Express.js. Gebruikers worden automatisch gekoppeld op basis van Preferred Gender, Vibe en als ze binnen de Age Range bevonden. Ik heb tests uitgevoerd met dummydata en dit gedeeld met het team voor feedback.
 👉 Screenshot: Matching logica in je JS code + testoutput of match-resultaat op de site.
 
 # Week 8
